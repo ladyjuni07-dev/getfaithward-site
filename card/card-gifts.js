@@ -1080,6 +1080,1686 @@ window.FW_OCCASIONS = {
    }
   ]
  },
+ "babyshower": {
+  "id": "babyshower",
+  "group": "family",
+  "label": "Baby Shower Blessing",
+  "title": "Blessings on your little one",
+  "faith": "{to}, I'm celebrating with you and praying for you and your sweet baby. God is already knitting this little life together with love.",
+  "gentle": "{to}, I'm so happy for you and wishing you and your baby every blessing as you get ready to meet each other.",
+  "prayer": "Lord, thank You for this little one. Keep {to} and the baby healthy and safe, and fill these days of waiting with peace and joy. Amen.",
+  "gift": "7 days of waiting with joy",
+  "verses": [
+   {
+    "text": "For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+    "ref": "Psalm 139:13-14 (WEB)"
+   },
+   {
+    "text": "Behold, children are a heritage of the LORD. The fruit of the womb is his reward.",
+    "ref": "Psalm 127:3 (WEB)"
+   },
+   {
+    "text": "“Before I formed you in the womb, I knew you. Before you were born, I sanctified you. I have appointed you a prophet to the nations.”",
+    "ref": "Jeremiah 1:5 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+    "ref": "Isaiah 40:11 (WEB)"
+   },
+   {
+    "text": "I prayed for this child, and the LORD has given me my petition which I asked of him.",
+    "ref": "1 Samuel 1:27 (WEB)"
+   },
+   {
+    "text": "Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!”",
+    "ref": "Luke 1:45 (WEB)"
+   },
+   {
+    "text": "He settles the barren woman in her home as a joyful mother of children. Praise the LORD!",
+    "ref": "Psalm 113:9 (WEB)"
+   },
+   {
+    "text": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+    "ref": "James 1:17 (WEB)"
+   },
+   {
+    "text": "As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”",
+    "ref": "Isaiah 66:13 (WEB)"
+   },
+   {
+    "text": "But the LORD’s loving kindness is from everlasting to everlasting with those who fear him, his righteousness to children’s children, to those who keep his covenant, to those who remember to obey his precepts.",
+    "ref": "Psalm 103:17-18 (WEB)"
+   },
+   {
+    "text": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+    "ref": "3 John 1:2 (WEB)"
+   }
+  ]
+ },
+ "dedication": {
+  "id": "dedication",
+  "group": "family",
+  "label": "Baby Dedication",
+  "title": "Dedicated to the Lord",
+  "faith": "{to}, what a beautiful day. I'm praying with you as you give this little one to the Lord and promise to raise them in His love.",
+  "gentle": "{to}, wishing you and your little one a beautiful, joy-filled day surrounded by people who love you.",
+  "prayer": "Lord, we give this little one to You. Give {to} wisdom, patience and joy, and let this child grow up knowing how much You love them. Amen.",
+  "gift": "7 days for raising them in faith",
+  "verses": [
+   {
+    "text": "I prayed for this child, and the LORD has given me my petition which I asked of him. Therefore I have also given him to the LORD. As long as he lives he is given to the LORD.” He worshiped the LORD there.",
+    "ref": "1 Samuel 1:27-28 (WEB)"
+   },
+   {
+    "text": "Train up a child in the way he should go, and when he is old he will not depart from it.",
+    "ref": "Proverbs 22:6 (WEB)"
+   },
+   {
+    "text": "He took them in his arms and blessed them, laying his hands on them.",
+    "ref": "Mark 10:16 (WEB)"
+   },
+   {
+    "text": "These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.",
+    "ref": "Deuteronomy 6:6-7 (WEB)"
+   },
+   {
+    "text": "We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.",
+    "ref": "Psalm 78:4 (WEB)"
+   },
+   {
+    "text": "If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”",
+    "ref": "Joshua 24:15 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "But Jesus said, “Allow the little children, and don’t forbid them to come to me; for the Kingdom of Heaven belongs to ones like these.”",
+    "ref": "Matthew 19:14 (WEB)"
+   },
+   {
+    "text": "God, you have taught me from my youth. Until now, I have declared your wondrous works.",
+    "ref": "Psalm 71:17 (WEB)"
+   },
+   {
+    "text": "And Jesus increased in wisdom and stature, and in favor with God and men.",
+    "ref": "Luke 2:52 (WEB)"
+   },
+   {
+    "text": "From infancy, you have known the holy Scriptures which are able to make you wise for salvation through faith which is in Christ Jesus.",
+    "ref": "2 Timothy 3:15 (WEB)"
+   },
+   {
+    "text": "But the LORD’s loving kindness is from everlasting to everlasting with those who fear him, his righteousness to children’s children, to those who keep his covenant, to those who remember to obey his precepts.",
+    "ref": "Psalm 103:17-18 (WEB)"
+   }
+  ]
+ },
+ "adoption": {
+  "id": "adoption",
+  "group": "family",
+  "label": "Adoption Day",
+  "title": "Chosen and loved",
+  "faith": "Happy Adoption Day, {to}! Your family is a picture of the way God brings us home. I'm celebrating and praying for you all.",
+  "gentle": "Happy Adoption Day, {to}! Celebrating your family and all the love that brought you together.",
+  "prayer": "Father, thank You for bringing this family together. Fill {to}'s home with love that grows deeper every year, and let each heart feel truly at home. Amen.",
+  "gift": "7 days of being chosen",
+  "verses": [
+   {
+    "text": "having predestined us for adoption as children through Jesus Christ to himself, according to the good pleasure of his desire, to the praise of the glory of his grace, by which he freely gave us favor in the Beloved.",
+    "ref": "Ephesians 1:5-6 (WEB)"
+   },
+   {
+    "text": "God sets the lonely in families. He brings out the prisoners with singing, but the rebellious dwell in a sun-scorched land.",
+    "ref": "Psalm 68:6 (WEB)"
+   },
+   {
+    "text": "For you didn’t receive the spirit of bondage again to fear, but you received the Spirit of adoption, by whom we cry, “Abba! Father!”",
+    "ref": "Romans 8:15 (WEB)"
+   },
+   {
+    "text": "See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.",
+    "ref": "1 John 3:1 (WEB)"
+   },
+   {
+    "text": "So you are no longer a bondservant, but a son; and if a son, then an heir of God through Christ.",
+    "ref": "Galatians 4:7 (WEB)"
+   },
+   {
+    "text": "I will not leave you orphans. I will come to you.",
+    "ref": "John 14:18 (WEB)"
+   },
+   {
+    "text": "When my father and my mother forsake me, then the LORD will take me up.",
+    "ref": "Psalm 27:10 (WEB)"
+   },
+   {
+    "text": "Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.",
+    "ref": "James 1:27 (WEB)"
+   },
+   {
+    "text": "“Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands. Your walls are continually before me.",
+    "ref": "Isaiah 49:15-16 (WEB)"
+   },
+   {
+    "text": "The LORD appeared of old to me, saying, “Yes, I have loved you with an everlasting love. Therefore I have drawn you with loving kindness.",
+    "ref": "Jeremiah 31:3 (WEB)"
+   },
+   {
+    "text": "The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+    "ref": "Zephaniah 3:17 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "welcomebaby": {
+  "id": "welcomebaby",
+  "group": "family",
+  "label": "Welcome Home Baby",
+  "title": "Welcome home, little one",
+  "faith": "{to}, welcome home to your little one! I'm thanking God for this precious gift and praying for rest and joy in your home.",
+  "gentle": "{to}, welcome home to your little one! Wishing your family sweet sleep, lots of snuggles and so much joy.",
+  "prayer": "Lord, thank You for bringing this baby home. Give {to} rest in the long nights, strength for the days and joy in every little moment. Amen.",
+  "gift": "7 days for new parents",
+  "verses": [
+   {
+    "text": "Behold, children are a heritage of the LORD. The fruit of the womb is his reward.",
+    "ref": "Psalm 127:3 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+    "ref": "Isaiah 40:11 (WEB)"
+   },
+   {
+    "text": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+    "ref": "Psalm 139:14 (WEB)"
+   },
+   {
+    "text": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+    "ref": "James 1:17 (WEB)"
+   },
+   {
+    "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+    "ref": "Psalm 4:8 (WEB)"
+   },
+   {
+    "text": "The LORD will keep you from all evil. He will keep your soul. The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:7-8 (WEB)"
+   },
+   {
+    "text": "As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”",
+    "ref": "Isaiah 66:13 (WEB)"
+   },
+   {
+    "text": "He settles the barren woman in her home as a joyful mother of children. Praise the LORD!",
+    "ref": "Psalm 113:9 (WEB)"
+   },
+   {
+    "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+    "ref": "Matthew 11:28 (WEB)"
+   },
+   {
+    "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+    "ref": "Lamentations 3:22-23 (WEB)"
+   },
+   {
+    "text": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+    "ref": "Psalm 16:11 (WEB)"
+   }
+  ]
+ },
+ "grandparents": {
+  "id": "grandparents",
+  "group": "family",
+  "label": "Grandparents' Blessing",
+  "title": "Blessed to be a grandparent",
+  "faith": "{to}, congratulations on your grandbaby! What a gift to pass your faith and love down to another generation.",
+  "gentle": "{to}, congratulations on your grandbaby! Your family is so lucky to have your love.",
+  "prayer": "Lord, thank You for {to} and for this new grandchild. Let their love, wisdom and faith bless this little one for many years. Amen.",
+  "gift": "7 days of passing it on",
+  "verses": [
+   {
+    "text": "Children’s children are the crown of old men; the glory of children is their parents.",
+    "ref": "Proverbs 17:6 (WEB)"
+   },
+   {
+    "text": "But the LORD’s loving kindness is from everlasting to everlasting with those who fear him, his righteousness to children’s children, to those who keep his covenant, to those who remember to obey his precepts.",
+    "ref": "Psalm 103:17-18 (WEB)"
+   },
+   {
+    "text": "having been reminded of the sincere faith that is in you, which lived first in your grandmother Lois and your mother Eunice and, I am persuaded, in you also.",
+    "ref": "2 Timothy 1:5 (WEB)"
+   },
+   {
+    "text": "Yes, even when I am old and gray-haired, God, don’t forsake me, until I have declared your strength to the next generation, your might to everyone who is to come.",
+    "ref": "Psalm 71:18 (WEB)"
+   },
+   {
+    "text": "They will still produce fruit in old age. They will be full of sap and green, to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.",
+    "ref": "Psalm 92:14-15 (WEB)"
+   },
+   {
+    "text": "We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.",
+    "ref": "Psalm 78:4 (WEB)"
+   },
+   {
+    "text": "Only be careful, and keep your soul diligently, lest you forget the things which your eyes saw, and lest they depart from your heart all the days of your life; but make them known to your children and your children’s children— the day that you stood before the LORD your God in Horeb, when the LORD said to me, “Assemble the people to me, and I will make them hear my words, that they may learn to fear me all the days that they live on the earth, and that they may teach their children.”",
+    "ref": "Deuteronomy 4:9-10 (WEB)"
+   },
+   {
+    "text": "Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.",
+    "ref": "Isaiah 46:4 (WEB)"
+   },
+   {
+    "text": "One generation will commend your works to another, and will declare your mighty acts.",
+    "ref": "Psalm 145:4 (WEB)"
+   },
+   {
+    "text": "Gray hair is a crown of glory. It is attained by a life of righteousness.",
+    "ref": "Proverbs 16:31 (WEB)"
+   },
+   {
+    "text": "Yes, may you see your children’s children. Peace be upon Israel.",
+    "ref": "Psalm 128:6 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "baptismanniv": {
+  "id": "baptismanniv",
+  "group": "church",
+  "label": "Baptism Anniversary",
+  "title": "Happy baptism anniversary",
+  "faith": "Happy baptism anniversary, {to}! I'm thanking God for the day you went public with your faith and for all He has done since.",
+  "gentle": "Happy anniversary of your baptism, {to}! Celebrating this special day with you.",
+  "prayer": "Lord, thank You for the day {to} was baptized. Keep them walking in newness of life, and finish the good work You began. Amen.",
+  "gift": "7 days of new life",
+  "verses": [
+   {
+    "text": "We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life.",
+    "ref": "Romans 6:4 (WEB)"
+   },
+   {
+    "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+    "ref": "2 Corinthians 5:17 (WEB)"
+   },
+   {
+    "text": "For as many of you as were baptized into Christ have put on Christ.",
+    "ref": "Galatians 3:27 (WEB)"
+   },
+   {
+    "text": "having been buried with him in baptism, in which you were also raised with him through faith in the working of God, who raised him from the dead.",
+    "ref": "Colossians 2:12 (WEB)"
+   },
+   {
+    "text": "Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.",
+    "ref": "Acts 2:38 (WEB)"
+   },
+   {
+    "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+    "ref": "Philippians 1:6 (WEB)"
+   },
+   {
+    "text": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
+    "ref": "Ephesians 2:10 (WEB)"
+   },
+   {
+    "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+    "ref": "Lamentations 3:22-23 (WEB)"
+   },
+   {
+    "text": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you, who by the power of God are guarded through faith for a salvation ready to be revealed in the last time.",
+    "ref": "1 Peter 1:3-5 (WEB)"
+   },
+   {
+    "text": "He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand. He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.",
+    "ref": "Psalm 40:2-3 (WEB)"
+   },
+   {
+    "text": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.",
+    "ref": "Matthew 28:19-20 (WEB)"
+   },
+   {
+    "text": "I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.",
+    "ref": "Galatians 2:20 (WEB)"
+   }
+  ]
+ },
+ "communion": {
+  "id": "communion",
+  "group": "church",
+  "label": "First Communion",
+  "title": "Remembering Jesus together",
+  "faith": "{to}, I'm so glad to celebrate your first Communion with you. Every time you take it, remember how much Jesus loves you.",
+  "gentle": "{to}, celebrating this special day at church with you.",
+  "prayer": "Lord Jesus, thank You for giving Your body and blood for us. Each time {to} remembers You at the table, let them know Your love more deeply. Amen.",
+  "gift": "7 days at the Lord's table",
+  "verses": [
+   {
+    "text": "When he had given thanks, he broke it and said, “Take, eat. This is my body, which is broken for you. Do this in memory of me.”",
+    "ref": "1 Corinthians 11:24 (WEB)"
+   },
+   {
+    "text": "He took bread, and when he had given thanks, he broke and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.”",
+    "ref": "Luke 22:19 (WEB)"
+   },
+   {
+    "text": "Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty.",
+    "ref": "John 6:35 (WEB)"
+   },
+   {
+    "text": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes.",
+    "ref": "1 Corinthians 11:26 (WEB)"
+   },
+   {
+    "text": "The cup of blessing which we bless, isn’t it a sharing of the blood of Christ? The bread which we break, isn’t it a sharing of the body of Christ?",
+    "ref": "1 Corinthians 10:16 (WEB)"
+   },
+   {
+    "text": "Greater love has no one than this, that someone lay down his life for his friends.",
+    "ref": "John 15:13 (WEB)"
+   },
+   {
+    "text": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+    "ref": "Romans 5:8 (WEB)"
+   },
+   {
+    "text": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+    "ref": "John 3:16 (WEB)"
+   },
+   {
+    "text": "Oh taste and see that the LORD is good. Blessed is the man who takes refuge in him.",
+    "ref": "Psalm 34:8 (WEB)"
+   },
+   {
+    "text": "We love him, because he first loved us.",
+    "ref": "1 John 4:19 (WEB)"
+   },
+   {
+    "text": "that Christ may dwell in your hearts through faith, to the end that you, being rooted and grounded in love, may be strengthened to comprehend with all the saints what is the width and length and height and depth, and to know Christ’s love which surpasses knowledge, that you may be filled with all the fullness of God.",
+    "ref": "Ephesians 3:17-19 (WEB)"
+   },
+   {
+    "text": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him and will dine with him, and he with me.",
+    "ref": "Revelation 3:20 (WEB)"
+   }
+  ]
+ },
+ "confirmation": {
+  "id": "confirmation",
+  "group": "church",
+  "label": "Confirmation",
+  "title": "Standing firm in faith",
+  "faith": "{to}, congratulations on your confirmation! I'm proud of you for standing up for your faith, and I'm praying you keep growing close to Jesus.",
+  "gentle": "{to}, congratulations on your confirmation! Wishing you a wonderful day.",
+  "prayer": "Lord, thank You for {to}'s faith. Make it deep and strong, keep them rooted in Your Word, and walk with them every step ahead. Amen.",
+  "gift": "7 days of standing firm",
+  "verses": [
+   {
+    "text": "Watch! Stand firm in the faith! Be courageous! Be strong!",
+    "ref": "1 Corinthians 16:13 (WEB)"
+   },
+   {
+    "text": "As therefore you received Christ Jesus the Lord, walk in him, rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving.",
+    "ref": "Colossians 2:6-7 (WEB)"
+   },
+   {
+    "text": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+    "ref": "2 Timothy 1:7 (WEB)"
+   },
+   {
+    "text": "Finally, be strong in the Lord and in the strength of his might.",
+    "ref": "Ephesians 6:10 (WEB)"
+   },
+   {
+    "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+    "ref": "Philippians 1:6 (WEB)"
+   },
+   {
+    "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+    "ref": "1 Timothy 4:12 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "ref": "Proverbs 3:5-6 (WEB)"
+   },
+   {
+    "text": "Your word is a lamp to my feet, and a light for my path.",
+    "ref": "Psalm 119:105 (WEB)"
+   },
+   {
+    "text": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+    "ref": "Romans 12:2 (WEB)"
+   },
+   {
+    "text": "let’s hold fast the confession of our hope without wavering; for he who promised is faithful.",
+    "ref": "Hebrews 10:23 (WEB)"
+   },
+   {
+    "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.",
+    "ref": "2 Peter 3:18 (WEB)"
+   }
+  ]
+ },
+ "salvationbday": {
+  "id": "salvationbday",
+  "group": "church",
+  "label": "Salvation Birthday",
+  "title": "Happy spiritual birthday",
+  "faith": "Happy spiritual birthday, {to}! I'm thanking God for the day you said yes to Jesus and for all He has done in you since.",
+  "gentle": "Happy special anniversary, {to}! Celebrating this day with you.",
+  "prayer": "Father, thank You for the day You brought {to} into Your family. Remind them of that joy today and keep drawing them closer to You. Amen.",
+  "gift": "7 days of remembering grace",
+  "verses": [
+   {
+    "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+    "ref": "2 Corinthians 5:17 (WEB)"
+   },
+   {
+    "text": "Jesus answered him, “Most certainly I tell you, unless one is born anew, he can’t see God’s Kingdom.”",
+    "ref": "John 3:3 (WEB)"
+   },
+   {
+    "text": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.",
+    "ref": "Ephesians 2:8-9 (WEB)"
+   },
+   {
+    "text": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you, who by the power of God are guarded through faith for a salvation ready to be revealed in the last time.",
+    "ref": "1 Peter 1:3-5 (WEB)"
+   },
+   {
+    "text": "Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.”",
+    "ref": "Luke 15:10 (WEB)"
+   },
+   {
+    "text": "But as many as received him, to them he gave the right to become God’s children, to those who believe in his name: who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.",
+    "ref": "John 1:12-13 (WEB)"
+   },
+   {
+    "text": "But when the kindness of God our Savior and his love toward mankind appeared, not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior; that being justified by his grace, we might be made heirs according to the hope of eternal life.",
+    "ref": "Titus 3:4-7 (WEB)"
+   },
+   {
+    "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+    "ref": "Philippians 1:6 (WEB)"
+   },
+   {
+    "text": "that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.",
+    "ref": "Romans 10:9 (WEB)"
+   },
+   {
+    "text": "who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love, in whom we have our redemption, the forgiveness of our sins.",
+    "ref": "Colossians 1:13-14 (WEB)"
+   },
+   {
+    "text": "He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand. He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.",
+    "ref": "Psalm 40:2-3 (WEB)"
+   },
+   {
+    "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.",
+    "ref": "Romans 8:1 (WEB)"
+   }
+  ]
+ },
+ "ordination": {
+  "id": "ordination",
+  "group": "church",
+  "label": "Ordination",
+  "title": "Called and set apart",
+  "faith": "{to}, congratulations on your ordination! I'm praying God fills you with wisdom, strength and joy as you serve His people.",
+  "gentle": "{to}, congratulations on your ordination! Wishing you joy as you begin this new calling.",
+  "prayer": "Lord, thank You for calling {to}. Fill them with Your Spirit, guard their heart and family, and make them a faithful shepherd of Your people. Amen.",
+  "gift": "7 days for a new shepherd",
+  "verses": [
+   {
+    "text": "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",
+    "ref": "2 Timothy 4:2 (WEB)"
+   },
+   {
+    "text": "shepherd the flock of God which is among you, exercising the oversight, not under compulsion, but voluntarily; not for dishonest gain, but willingly; not as lording it over those entrusted to you, but making yourselves examples to the flock. When the chief Shepherd is revealed, you will receive the crown of glory that doesn’t fade away.",
+    "ref": "1 Peter 5:2-4 (WEB)"
+   },
+   {
+    "text": "I will give you shepherds according to my heart, who will feed you with knowledge and understanding.",
+    "ref": "Jeremiah 3:15 (WEB)"
+   },
+   {
+    "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+    "ref": "1 Timothy 4:12 (WEB)"
+   },
+   {
+    "text": "Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.",
+    "ref": "2 Timothy 2:15 (WEB)"
+   },
+   {
+    "text": "I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+    "ref": "Isaiah 6:8 (WEB)"
+   },
+   {
+    "text": "Take heed, therefore, to yourselves and to all the flock, in which the Holy Spirit has made you overseers, to shepherd the assembly of the Lord and God which he purchased with his own blood.",
+    "ref": "Acts 20:28 (WEB)"
+   },
+   {
+    "text": "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.",
+    "ref": "1 Corinthians 15:58 (WEB)"
+   },
+   {
+    "text": "And whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.",
+    "ref": "Colossians 3:23-24 (WEB)"
+   },
+   {
+    "text": "But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God and not from ourselves.",
+    "ref": "2 Corinthians 4:7 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "pastor": {
+  "id": "pastor",
+  "group": "church",
+  "label": "Pastor Appreciation",
+  "title": "Thank you, Pastor",
+  "faith": "{to}, thank you for shepherding us so faithfully. I thank God for you and I'm praying for you and your family today.",
+  "gentle": "{to}, thank you for all you do for our church and community. You're appreciated.",
+  "prayer": "Lord, thank You for {to}. Refresh them, protect their family, give them rest and let them see the fruit of their faithful work. Amen.",
+  "gift": "7 days of encouragement for a pastor",
+  "verses": [
+   {
+    "text": "Obey your leaders and submit to them, for they watch on behalf of your souls, as those who will give account, that they may do this with joy and not with groaning, for that would be unprofitable for you.",
+    "ref": "Hebrews 13:17 (WEB)"
+   },
+   {
+    "text": "But we beg you, brothers, to know those who labor among you, and are over you in the Lord and admonish you, and to respect and honor them in love for their work’s sake. Be at peace among yourselves.",
+    "ref": "1 Thessalonians 5:12-13 (WEB)"
+   },
+   {
+    "text": "We always give thanks to God for all of you, mentioning you in our prayers, remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+    "ref": "1 Thessalonians 1:2-3 (WEB)"
+   },
+   {
+    "text": "When the chief Shepherd is revealed, you will receive the crown of glory that doesn’t fade away.",
+    "ref": "1 Peter 5:4 (WEB)"
+   },
+   {
+    "text": "Let’s not be weary in doing good, for we will reap in due season if we don’t give up.",
+    "ref": "Galatians 6:9 (WEB)"
+   },
+   {
+    "text": "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.",
+    "ref": "1 Corinthians 15:58 (WEB)"
+   },
+   {
+    "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+    "ref": "Isaiah 40:31 (WEB)"
+   },
+   {
+    "text": "Therefore we don’t faint, but though our outward person is decaying, yet our inward person is renewed day by day.",
+    "ref": "2 Corinthians 4:16 (WEB)"
+   },
+   {
+    "text": "For God is not unrighteous, so as to forget your work and the labor of love which you showed toward his name, in that you served the saints, and still do serve them.",
+    "ref": "Hebrews 6:10 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.",
+    "ref": "Psalm 90:17 (WEB)"
+   },
+   {
+    "text": "And how will they preach unless they are sent? As it is written: “How beautiful are the feet of those who preach the Good News of peace, who bring glad tidings of good things!”",
+    "ref": "Romans 10:15 (WEB)"
+   }
+  ]
+ },
+ "churchanniv": {
+  "id": "churchanniv",
+  "group": "church",
+  "label": "Church Anniversary",
+  "title": "Happy church anniversary",
+  "faith": "Happy church anniversary, {to}! Thanking God for every year of worship, prayer and faithfulness, and for all He'll do next.",
+  "gentle": "Happy anniversary, {to}! Celebrating all the years of community and care.",
+  "prayer": "Lord, thank You for every year You've kept this church. Bless {to} and every family in it, and use them to share Your love for many years to come. Amen.",
+  "gift": "7 days of remembering His faithfulness",
+  "verses": [
+   {
+    "text": "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+    "ref": "Psalm 100:5 (WEB)"
+   },
+   {
+    "text": "I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.",
+    "ref": "Matthew 16:18 (WEB)"
+   },
+   {
+    "text": "I thank my God whenever I remember you, always in every request of mine on behalf of you all, making my requests with joy, for your partnership in furtherance of the Good News from the first day until now; being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+    "ref": "Philippians 1:3-6 (WEB)"
+   },
+   {
+    "text": "Then Samuel took a stone and set it between Mizpah and Shen, and called its name Ebenezer, saying, “The LORD helped us until now.”",
+    "ref": "1 Samuel 7:12 (WEB)"
+   },
+   {
+    "text": "One generation will commend your works to another, and will declare your mighty acts.",
+    "ref": "Psalm 145:4 (WEB)"
+   },
+   {
+    "text": "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart, praising God and having favor with all the people. The Lord added to the assembly day by day those who were being saved.",
+    "ref": "Acts 2:46-47 (WEB)"
+   },
+   {
+    "text": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us, to him be the glory in the assembly and in Christ Jesus to all generations, forever and ever. Amen.",
+    "ref": "Ephesians 3:20-21 (WEB)"
+   },
+   {
+    "text": "Let’s consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.",
+    "ref": "Hebrews 10:24-25 (WEB)"
+   },
+   {
+    "text": "A Song of Ascents. By David. I was glad when they said to me, “Let’s go to the LORD’s house!”",
+    "ref": "Psalm 122:1 (WEB)"
+   },
+   {
+    "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+    "ref": "Lamentations 3:22-23 (WEB)"
+   },
+   {
+    "text": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+    "ref": "Psalm 136:1 (WEB)"
+   },
+   {
+    "text": "Now you are the body of Christ, and members individually.",
+    "ref": "1 Corinthians 12:27 (WEB)"
+   }
+  ]
+ },
+ "mission": {
+  "id": "mission",
+  "group": "church",
+  "label": "Mission Trip Send-Off",
+  "title": "Go with God",
+  "faith": "{to}, I'm so proud of you for going! I'll be praying for safe travels, open hearts and God's power working through you.",
+  "gentle": "{to}, wishing you safe travels and a meaningful trip. I'll be thinking of you.",
+  "prayer": "Lord, go before {to}. Keep them safe, give them strength and joy, open hearts wherever they go and bring them home full of stories of You. Amen.",
+  "gift": "7 days for the journey",
+  "verses": [
+   {
+    "text": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.",
+    "ref": "Matthew 28:19-20 (WEB)"
+   },
+   {
+    "text": "I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+    "ref": "Isaiah 6:8 (WEB)"
+   },
+   {
+    "text": "And how will they preach unless they are sent? As it is written: “How beautiful are the feet of those who preach the Good News of peace, who bring glad tidings of good things!”",
+    "ref": "Romans 10:15 (WEB)"
+   },
+   {
+    "text": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
+    "ref": "Acts 1:8 (WEB)"
+   },
+   {
+    "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:8 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”",
+    "ref": "Isaiah 52:7 (WEB)"
+   },
+   {
+    "text": "He said to them, “Go into all the world and preach the Good News to the whole creation.",
+    "ref": "Mark 16:15 (WEB)"
+   },
+   {
+    "text": "praying together for us also, that God may open to us a door for the word, to speak the mystery of Christ, for which I am also in bonds, that I may reveal it as I ought to speak.",
+    "ref": "Colossians 4:3-4 (WEB)"
+   },
+   {
+    "text": "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.",
+    "ref": "1 Corinthians 15:58 (WEB)"
+   },
+   {
+    "text": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
+    "ref": "Deuteronomy 31:8 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "welcomechurch": {
+  "id": "welcomechurch",
+  "group": "church",
+  "label": "Welcome to the Church Family",
+  "title": "Welcome to the family",
+  "faith": "{to}, welcome to our church family! We're so glad you're here, and I'm praying you feel at home with us.",
+  "gentle": "{to}, welcome! We're so glad you're here.",
+  "prayer": "Lord, thank You for bringing {to} to us. Help them find friends, a place to serve and a church family that loves them well. Amen.",
+  "gift": "7 days of belonging",
+  "verses": [
+   {
+    "text": "Therefore accept one another, even as Christ also accepted you, to the glory of God.",
+    "ref": "Romans 15:7 (WEB)"
+   },
+   {
+    "text": "So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God, being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone; in whom the whole building, fitted together, grows into a holy temple in the Lord; in whom you also are built together for a habitation of God in the Spirit.",
+    "ref": "Ephesians 2:19-22 (WEB)"
+   },
+   {
+    "text": "Now you are the body of Christ, and members individually.",
+    "ref": "1 Corinthians 12:27 (WEB)"
+   },
+   {
+    "text": "Let’s consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.",
+    "ref": "Hebrews 10:24-25 (WEB)"
+   },
+   {
+    "text": "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart, praising God and having favor with all the people. The Lord added to the assembly day by day those who were being saved.",
+    "ref": "Acts 2:46-47 (WEB)"
+   },
+   {
+    "text": "As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.",
+    "ref": "1 Peter 4:10 (WEB)"
+   },
+   {
+    "text": "Bear one another’s burdens, and so fulfill the law of Christ.",
+    "ref": "Galatians 6:2 (WEB)"
+   },
+   {
+    "text": "By this everyone will know that you are my disciples, if you have love for one another.”",
+    "ref": "John 13:35 (WEB)"
+   },
+   {
+    "text": "A Song of Ascents. By David. See how good and how pleasant it is for brothers to live together in unity!",
+    "ref": "Psalm 133:1 (WEB)"
+   },
+   {
+    "text": "God sets the lonely in families. He brings out the prisoners with singing, but the rebellious dwell in a sun-scorched land.",
+    "ref": "Psalm 68:6 (WEB)"
+   },
+   {
+    "text": "Above all these things, walk in love, which is the bond of perfection.",
+    "ref": "Colossians 3:14 (WEB)"
+   },
+   {
+    "text": "We always give thanks to God for all of you, mentioning you in our prayers, remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+    "ref": "1 Thessalonians 1:2-3 (WEB)"
+   }
+  ]
+ },
+ "engagement": {
+  "id": "engagement",
+  "group": "love",
+  "label": "Engagement",
+  "title": "You're engaged!",
+  "faith": "{to}, congratulations on your engagement! I'm praying God blesses your love and builds your marriage on Him.",
+  "gentle": "{to}, congratulations on your engagement! I'm so happy for you both.",
+  "prayer": "Lord, thank You for this love. Bless {to} as they plan and prepare, and build their marriage on You from the very first day. Amen.",
+  "gift": "7 days of getting ready",
+  "verses": [
+   {
+    "text": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned.",
+    "ref": "Song of Solomon 8:7 (WEB)"
+   },
+   {
+    "text": "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up.",
+    "ref": "Ecclesiastes 4:9-10 (WEB)"
+   },
+   {
+    "text": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things.",
+    "ref": "1 Corinthians 13:4-7 (WEB)"
+   },
+   {
+    "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+    "ref": "Ecclesiastes 4:12 (WEB)"
+   },
+   {
+    "text": "Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God.",
+    "ref": "1 John 4:7 (WEB)"
+   },
+   {
+    "text": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+    "ref": "Ruth 1:16 (WEB)"
+   },
+   {
+    "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "ref": "Proverbs 3:5-6 (WEB)"
+   },
+   {
+    "text": "Above all these things, walk in love, which is the bond of perfection.",
+    "ref": "Colossians 3:14 (WEB)"
+   },
+   {
+    "text": "Whoever finds a wife finds a good thing, and obtains favor of the LORD.",
+    "ref": "Proverbs 18:22 (WEB)"
+   },
+   {
+    "text": "Also delight yourself in the LORD, and he will give you the desires of your heart.",
+    "ref": "Psalm 37:4 (WEB)"
+   },
+   {
+    "text": "And above all things be earnest in your love among yourselves, for love covers a multitude of sins.",
+    "ref": "1 Peter 4:8 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "bridalshower": {
+  "id": "bridalshower",
+  "group": "love",
+  "label": "Bridal Shower",
+  "title": "Showered with love",
+  "faith": "{to}, I'm celebrating you! Praying God fills your marriage with joy, laughter and His love that never fails.",
+  "gentle": "{to}, I'm celebrating you! Wishing you so much joy as you get ready for the big day.",
+  "prayer": "Lord, bless {to} as she prepares for her wedding. Fill her heart with peace, her home with love and her marriage with You. Amen.",
+  "gift": "7 days for the bride",
+  "verses": [
+   {
+    "text": "Who can find a worthy woman? For her value is far above rubies. The heart of her husband trusts in her. He shall have no lack of gain.",
+    "ref": "Proverbs 31:10-11 (WEB)"
+   },
+   {
+    "text": "He brought me to the banquet hall. His banner over me is love.",
+    "ref": "Song of Solomon 2:4 (WEB)"
+   },
+   {
+    "text": "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up.",
+    "ref": "Ecclesiastes 4:9-10 (WEB)"
+   },
+   {
+    "text": "bears all things, believes all things, hopes all things, and endures all things.",
+    "ref": "1 Corinthians 13:7 (WEB)"
+   },
+   {
+    "text": "Strength and dignity are her clothing. She laughs at the time to come.",
+    "ref": "Proverbs 31:25 (WEB)"
+   },
+   {
+    "text": "Also delight yourself in the LORD, and he will give you the desires of your heart.",
+    "ref": "Psalm 37:4 (WEB)"
+   },
+   {
+    "text": "Charm is deceitful, and beauty is vain; but a woman who fears the LORD, she shall be praised.",
+    "ref": "Proverbs 31:30 (WEB)"
+   },
+   {
+    "text": "This I pray, that your love may abound yet more and more in knowledge and all discernment, so that you may approve the things that are excellent, that you may be sincere and without offense to the day of Christ, being filled with the fruits of righteousness which are through Jesus Christ, to the glory and praise of God.",
+    "ref": "Philippians 1:9-11 (WEB)"
+   },
+   {
+    "text": "Above all these things, walk in love, which is the bond of perfection.",
+    "ref": "Colossians 3:14 (WEB)"
+   },
+   {
+    "text": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+    "ref": "Romans 15:13 (WEB)"
+   },
+   {
+    "text": "Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.",
+    "ref": "Psalm 90:17 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "anniversary": {
+  "id": "anniversary",
+  "group": "love",
+  "label": "Wedding Anniversary",
+  "title": "Happy anniversary",
+  "faith": "Happy anniversary, {to}! Thanking God for your love and praying He blesses the years ahead even more.",
+  "gentle": "Happy anniversary, {to}! Celebrating your love today.",
+  "prayer": "Lord, thank You for every year of {to}'s marriage. Keep their love strong and tender, and let it grow richer every year. Amen.",
+  "gift": "7 days for two hearts",
+  "verses": [
+   {
+    "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+    "ref": "Ecclesiastes 4:12 (WEB)"
+   },
+   {
+    "text": "bears all things, believes all things, hopes all things, and endures all things. Love never fails. But where there are prophecies, they will be done away with. Where there are various languages, they will cease. Where there is knowledge, it will be done away with.",
+    "ref": "1 Corinthians 13:7-8 (WEB)"
+   },
+   {
+    "text": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned.",
+    "ref": "Song of Solomon 8:7 (WEB)"
+   },
+   {
+    "text": "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up.",
+    "ref": "Ecclesiastes 4:9-10 (WEB)"
+   },
+   {
+    "text": "Above all these things, walk in love, which is the bond of perfection.",
+    "ref": "Colossians 3:14 (WEB)"
+   },
+   {
+    "text": "with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace.",
+    "ref": "Ephesians 4:2-3 (WEB)"
+   },
+   {
+    "text": "And above all things be earnest in your love among yourselves, for love covers a multitude of sins.",
+    "ref": "1 Peter 4:8 (WEB)"
+   },
+   {
+    "text": "Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God.",
+    "ref": "1 John 4:7 (WEB)"
+   },
+   {
+    "text": "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+    "ref": "Psalm 100:5 (WEB)"
+   },
+   {
+    "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+    "ref": "Lamentations 3:22-23 (WEB)"
+   },
+   {
+    "text": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart. So you will find favor, and good understanding in the sight of God and man.",
+    "ref": "Proverbs 3:3-4 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "vowrenewal": {
+  "id": "vowrenewal",
+  "group": "love",
+  "label": "Vow Renewal",
+  "title": "Saying yes again",
+  "faith": "{to}, what a beautiful thing to say yes again! Praying God blesses your marriage with even deeper love in the years ahead.",
+  "gentle": "{to}, congratulations on renewing your vows! Celebrating your love with you.",
+  "prayer": "Lord, thank You for keeping {to}'s marriage. As they promise again, make their love new and strong, and walk with them every step ahead. Amen.",
+  "gift": "7 days of renewed love",
+  "verses": [
+   {
+    "text": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+    "ref": "Ruth 1:16 (WEB)"
+   },
+   {
+    "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+    "ref": "Ecclesiastes 4:12 (WEB)"
+   },
+   {
+    "text": "bears all things, believes all things, hopes all things, and endures all things. Love never fails. But where there are prophecies, they will be done away with. Where there are various languages, they will cease. Where there is knowledge, it will be done away with.",
+    "ref": "1 Corinthians 13:7-8 (WEB)"
+   },
+   {
+    "text": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned.",
+    "ref": "Song of Solomon 8:7 (WEB)"
+   },
+   {
+    "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+    "ref": "Lamentations 3:22-23 (WEB)"
+   },
+   {
+    "text": "Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.",
+    "ref": "Isaiah 43:19 (WEB)"
+   },
+   {
+    "text": "Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.",
+    "ref": "Psalm 90:17 (WEB)"
+   },
+   {
+    "text": "with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace.",
+    "ref": "Ephesians 4:2-3 (WEB)"
+   },
+   {
+    "text": "Above all these things, walk in love, which is the bond of perfection.",
+    "ref": "Colossians 3:14 (WEB)"
+   },
+   {
+    "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+    "ref": "Philippians 1:6 (WEB)"
+   },
+   {
+    "text": "But the LORD’s loving kindness is from everlasting to everlasting with those who fear him, his righteousness to children’s children, to those who keep his covenant, to those who remember to obey his precepts.",
+    "ref": "Psalm 103:17-18 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "newhome": {
+  "id": "newhome",
+  "group": "life",
+  "label": "New Home Blessing",
+  "title": "Blessings on your new home",
+  "faith": "{to}, congratulations on your new home! I'm praying it's filled with peace, laughter and God's presence in every room.",
+  "gentle": "{to}, congratulations on your new home! Wishing you peace, laughter and lots of happy memories there.",
+  "prayer": "Lord, bless {to}'s new home. Fill it with Your peace, protect everyone who lives there and make it a place where people feel welcome and loved. Amen.",
+  "gift": "7 days of blessing a home",
+  "verses": [
+   {
+    "text": "If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”",
+    "ref": "Joshua 24:15 (WEB)"
+   },
+   {
+    "text": "Unless the LORD builds the house, they who build it labor in vain. Unless the LORD watches over the city, the watchman guards it in vain.",
+    "ref": "Psalm 127:1 (WEB)"
+   },
+   {
+    "text": "Through wisdom a house is built; by understanding it is established; by knowledge the rooms are filled with all rare and beautiful treasure.",
+    "ref": "Proverbs 24:3-4 (WEB)"
+   },
+   {
+    "text": "Better is a dinner of herbs, where love is, than a fattened calf with hatred.",
+    "ref": "Proverbs 15:17 (WEB)"
+   },
+   {
+    "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+    "ref": "Psalm 4:8 (WEB)"
+   },
+   {
+    "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:8 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "The LORD’s curse is in the house of the wicked, but he blesses the habitation of the righteous.",
+    "ref": "Proverbs 3:33 (WEB)"
+   },
+   {
+    "text": "You shall write them on the door posts of your house and on your gates.",
+    "ref": "Deuteronomy 6:9 (WEB)"
+   },
+   {
+    "text": "Into whatever house you enter, first say, ‘Peace be to this house.’",
+    "ref": "Luke 10:5 (WEB)"
+   },
+   {
+    "text": "The lines have fallen to me in pleasant places. Yes, I have a good inheritance.",
+    "ref": "Psalm 16:6 (WEB)"
+   },
+   {
+    "text": "contributing to the needs of the saints, and given to hospitality.",
+    "ref": "Romans 12:13 (WEB)"
+   }
+  ]
+ },
+ "newjob": {
+  "id": "newjob",
+  "group": "life",
+  "label": "New Job",
+  "title": "Congrats on the new job",
+  "faith": "{to}, congratulations on your new job! Praying God gives you favor, wisdom and joy in this new place.",
+  "gentle": "{to}, congratulations on your new job! Wishing you a great start.",
+  "prayer": "Lord, bless {to} in this new job. Give them wisdom to learn quickly, kind coworkers and joy in doing good work for You. Amen.",
+  "gift": "7 days for a new start at work",
+  "verses": [
+   {
+    "text": "And whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.",
+    "ref": "Colossians 3:23-24 (WEB)"
+   },
+   {
+    "text": "Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.",
+    "ref": "Psalm 90:17 (WEB)"
+   },
+   {
+    "text": "Commit your deeds to the LORD, and your plans shall succeed.",
+    "ref": "Proverbs 16:3 (WEB)"
+   },
+   {
+    "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+    "ref": "James 1:5 (WEB)"
+   },
+   {
+    "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "ref": "Proverbs 3:5-6 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "I can do all things through Christ who strengthens me.",
+    "ref": "Philippians 4:13 (WEB)"
+   },
+   {
+    "text": "Do you see a man skilled in his work? He will serve kings. He won’t serve obscure men.",
+    "ref": "Proverbs 22:29 (WEB)"
+   },
+   {
+    "text": "Whatever your hand finds to do, do it with your might; for there is no work, nor plan, nor knowledge, nor wisdom, in Sheol, where you are going.",
+    "ref": "Ecclesiastes 9:10 (WEB)"
+   },
+   {
+    "text": "Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
+    "ref": "Matthew 5:16 (WEB)"
+   },
+   {
+    "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "ref": "Isaiah 41:10 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "retirement": {
+  "id": "retirement",
+  "group": "life",
+  "label": "Retirement",
+  "title": "Happy retirement",
+  "faith": "Happy retirement, {to}! Thanking God for your years of hard work and praying this new season is full of rest, joy and purpose.",
+  "gentle": "Happy retirement, {to}! You've earned every bit of this. Enjoy it.",
+  "prayer": "Lord, thank You for every year of {to}'s work. Bless this new season with health, rest, good friends and fresh ways to serve You. Amen.",
+  "gift": "7 days for a new season",
+  "verses": [
+   {
+    "text": "They will still produce fruit in old age. They will be full of sap and green, to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.",
+    "ref": "Psalm 92:14-15 (WEB)"
+   },
+   {
+    "text": "Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.",
+    "ref": "Isaiah 46:4 (WEB)"
+   },
+   {
+    "text": "I have fought the good fight. I have finished the course. I have kept the faith.",
+    "ref": "2 Timothy 4:7 (WEB)"
+   },
+   {
+    "text": "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end.",
+    "ref": "Ecclesiastes 3:11 (WEB)"
+   },
+   {
+    "text": "Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.",
+    "ref": "Psalm 90:17 (WEB)"
+   },
+   {
+    "text": "Also delight yourself in the LORD, and he will give you the desires of your heart.",
+    "ref": "Psalm 37:4 (WEB)"
+   },
+   {
+    "text": "Yes, even when I am old and gray-haired, God, don’t forsake me, until I have declared your strength to the next generation, your might to everyone who is to come.",
+    "ref": "Psalm 71:18 (WEB)"
+   },
+   {
+    "text": "For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.",
+    "ref": "Jeremiah 29:11 (WEB)"
+   },
+   {
+    "text": "Gray hair is a crown of glory. It is attained by a life of righteousness.",
+    "ref": "Proverbs 16:31 (WEB)"
+   },
+   {
+    "text": "“His lord said to him, ‘Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.’",
+    "ref": "Matthew 25:21 (WEB)"
+   },
+   {
+    "text": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+    "ref": "Psalm 16:11 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "school": {
+  "id": "school",
+  "group": "life",
+  "label": "Back to School",
+  "title": "Have a great year",
+  "faith": "{to}, have a great school year! I'm praying for good friends, kind teachers and God's peace in every class.",
+  "gentle": "{to}, have a great school year! Wishing you good friends, kind teachers and lots of fun.",
+  "prayer": "Lord, go with {to} into this school year. Give them a clear mind, good friends and courage, and let them know You are with them every day. Amen.",
+  "gift": "7 days for a new school year",
+  "verses": [
+   {
+    "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+    "ref": "James 1:5 (WEB)"
+   },
+   {
+    "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "ref": "Proverbs 3:5-6 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "I can do all things through Christ who strengthens me.",
+    "ref": "Philippians 4:13 (WEB)"
+   },
+   {
+    "text": "For the LORD gives wisdom. Out of his mouth comes knowledge and understanding.",
+    "ref": "Proverbs 2:6 (WEB)"
+   },
+   {
+    "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+    "ref": "1 Timothy 4:12 (WEB)"
+   },
+   {
+    "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "ref": "Isaiah 41:10 (WEB)"
+   },
+   {
+    "text": "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.",
+    "ref": "Psalm 32:8 (WEB)"
+   },
+   {
+    "text": "And Jesus increased in wisdom and stature, and in favor with God and men.",
+    "ref": "Luke 2:52 (WEB)"
+   },
+   {
+    "text": "Now as for these four youths, God gave them knowledge and skill in all learning and wisdom; and Daniel had understanding in all visions and dreams.",
+    "ref": "Daniel 1:17 (WEB)"
+   },
+   {
+    "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+    "ref": "Philippians 4:6 (WEB)"
+   },
+   {
+    "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:8 (WEB)"
+   }
+  ]
+ },
+ "movingaway": {
+  "id": "movingaway",
+  "group": "life",
+  "label": "Moving Away",
+  "title": "Go with God",
+  "faith": "{to}, I'm going to miss you so much. Praying God goes before you and gives you a home and friends where you're going.",
+  "gentle": "{to}, I'm going to miss you! Wishing you an easy move and a wonderful new start.",
+  "prayer": "Lord, go before {to}. Make this move smooth, give them good friends and a church home quickly, and remind them they're loved here. Amen.",
+  "gift": "7 days for the move",
+  "verses": [
+   {
+    "text": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
+    "ref": "Deuteronomy 31:8 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "We always give thanks to God for all of you, mentioning you in our prayers, remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+    "ref": "1 Thessalonians 1:2-3 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:8 (WEB)"
+   },
+   {
+    "text": "Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.",
+    "ref": "Isaiah 43:19 (WEB)"
+   },
+   {
+    "text": "If I take the wings of the dawn, and settle in the uttermost parts of the sea, even there your hand will lead me, and your right hand will hold me.",
+    "ref": "Psalm 139:9-10 (WEB)"
+   },
+   {
+    "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.”",
+    "ref": "Genesis 28:15 (WEB)"
+   },
+   {
+    "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "ref": "Proverbs 3:5-6 (WEB)"
+   },
+   {
+    "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "ref": "Isaiah 41:10 (WEB)"
+   },
+   {
+    "text": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+    "ref": "Psalm 16:11 (WEB)"
+   },
+   {
+    "text": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+    "ref": "Romans 15:13 (WEB)"
+   }
+  ]
+ },
+ "surgery": {
+  "id": "surgery",
+  "group": "support",
+  "label": "Surgery and Healing",
+  "title": "Praying for your surgery",
+  "faith": "{to}, I'm praying for you, for steady hands for your doctors and for a smooth, peaceful recovery.",
+  "gentle": "{to}, thinking of you and wishing you a smooth surgery and an easy recovery.",
+  "prayer": "Lord, hold {to} in Your hands. Guide the doctors and nurses, take away fear, and bring quick healing and real rest. Amen.",
+  "gift": "7 days for healing",
+  "verses": [
+   {
+    "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "ref": "Isaiah 41:10 (WEB)"
+   },
+   {
+    "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+    "ref": "Psalm 4:8 (WEB)"
+   },
+   {
+    "text": "Heal me, O LORD, and I will be healed. Save me, and I will be saved; for you are my praise.",
+    "ref": "Jeremiah 17:14 (WEB)"
+   },
+   {
+    "text": "LORD my God, I cried to you, and you have healed me.",
+    "ref": "Psalm 30:2 (WEB)"
+   },
+   {
+    "text": "He heals the broken in heart, and binds up their wounds.",
+    "ref": "Psalm 147:3 (WEB)"
+   },
+   {
+    "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+    "ref": "Philippians 4:6-7 (WEB)"
+   },
+   {
+    "text": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
+    "ref": "Isaiah 26:3 (WEB)"
+   },
+   {
+    "text": "God is our refuge and strength, a very present help in trouble.",
+    "ref": "Psalm 46:1 (WEB)"
+   },
+   {
+    "text": "The LORD will keep you from all evil. He will keep your soul.",
+    "ref": "Psalm 121:7 (WEB)"
+   },
+   {
+    "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+    "ref": "Isaiah 40:31 (WEB)"
+   },
+   {
+    "text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.",
+    "ref": "Psalm 23:4 (WEB)"
+   },
+   {
+    "text": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+    "ref": "3 John 1:2 (WEB)"
+   }
+  ]
+ },
+ "deployment": {
+  "id": "deployment",
+  "group": "support",
+  "label": "Military Deployment",
+  "title": "Praying for you while you serve",
+  "faith": "{to}, thank you for serving. I'll be praying for your safety, your strength and your safe return home.",
+  "gentle": "{to}, thank you for serving. Thinking of you and wishing you a safe return home.",
+  "prayer": "Lord, protect {to} wherever they go. Give them courage and rest, comfort the family at home, and bring them back safely. Amen.",
+  "gift": "7 days of courage",
+  "verses": [
+   {
+    "text": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of the LORD, “He is my refuge and my fortress; my God, in whom I trust.”",
+    "ref": "Psalm 91:1-2 (WEB)"
+   },
+   {
+    "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "ref": "Joshua 1:9 (WEB)"
+   },
+   {
+    "text": "Be strong and courageous. Don’t be afraid or scared of them, for the LORD your God himself is who goes with you. He will not fail you nor forsake you.”",
+    "ref": "Deuteronomy 31:6 (WEB)"
+   },
+   {
+    "text": "The LORD will keep you from all evil. He will keep your soul. The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:7-8 (WEB)"
+   },
+   {
+    "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "ref": "Isaiah 41:10 (WEB)"
+   },
+   {
+    "text": "God is our refuge and strength, a very present help in trouble.",
+    "ref": "Psalm 46:1 (WEB)"
+   },
+   {
+    "text": "The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+    "ref": "Psalm 18:2 (WEB)"
+   },
+   {
+    "text": "If I take the wings of the dawn, and settle in the uttermost parts of the sea, even there your hand will lead me, and your right hand will hold me.",
+    "ref": "Psalm 139:9-10 (WEB)"
+   },
+   {
+    "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+    "ref": "Philippians 4:7 (WEB)"
+   },
+   {
+    "text": "Finally, be strong in the Lord and in the strength of his might.",
+    "ref": "Ephesians 6:10 (WEB)"
+   },
+   {
+    "text": "Greater love has no one than this, that someone lay down his life for his friends.",
+    "ref": "John 15:13 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   }
+  ]
+ },
+ "homesoldier": {
+  "id": "homesoldier",
+  "group": "support",
+  "label": "Welcome Home Soldier",
+  "title": "Welcome home",
+  "faith": "Welcome home, {to}! Thanking God for bringing you back safely, and thank you for your service.",
+  "gentle": "Welcome home, {to}! So glad you're back, and thank you for your service.",
+  "prayer": "Lord, thank You for bringing {to} home. Give them deep rest, peace in their heart and mind, and joy in being with the people they love. Amen.",
+  "gift": "7 days of rest at home",
+  "verses": [
+   {
+    "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+    "ref": "Psalm 121:8 (WEB)"
+   },
+   {
+    "text": "The LORD has done great things for us, and we are glad.",
+    "ref": "Psalm 126:3 (WEB)"
+   },
+   {
+    "text": "We always give thanks to God for all of you, mentioning you in our prayers, remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+    "ref": "1 Thessalonians 1:2-3 (WEB)"
+   },
+   {
+    "text": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of the LORD, “He is my refuge and my fortress; my God, in whom I trust.”",
+    "ref": "Psalm 91:1-2 (WEB)"
+   },
+   {
+    "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+    "ref": "Matthew 11:28 (WEB)"
+   },
+   {
+    "text": "He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+    "ref": "Psalm 23:2-3 (WEB)"
+   },
+   {
+    "text": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
+    "ref": "Isaiah 26:3 (WEB)"
+   },
+   {
+    "text": "The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.",
+    "ref": "Psalm 28:7 (WEB)"
+   },
+   {
+    "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+    "ref": "Numbers 6:24-26 (WEB)"
+   },
+   {
+    "text": "Greater love has no one than this, that someone lay down his life for his friends.",
+    "ref": "John 15:13 (WEB)"
+   },
+   {
+    "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+    "ref": "Psalm 4:8 (WEB)"
+   },
+   {
+    "text": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+    "ref": "Psalm 136:1 (WEB)"
+   }
+  ]
+ },
+ "recovery": {
+  "id": "recovery",
+  "group": "support",
+  "label": "Recovery Milestone",
+  "title": "Proud of you",
+  "faith": "{to}, I'm so proud of you. Every day is a gift, and I'm praying God keeps giving you strength one day at a time.",
+  "gentle": "{to}, I'm so proud of you. Wishing you strength and peace, one day at a time.",
+  "prayer": "Lord, thank You for every day of {to}'s recovery. Keep them strong, surround them with good people and remind them how loved they are. Amen.",
+  "gift": "7 days, one day at a time",
+  "verses": [
+   {
+    "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+    "ref": "2 Corinthians 5:17 (WEB)"
+   },
+   {
+    "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+    "ref": "Lamentations 3:22-23 (WEB)"
+   },
+   {
+    "text": "I can do all things through Christ who strengthens me.",
+    "ref": "Philippians 4:13 (WEB)"
+   },
+   {
+    "text": "“Don’t remember the former things, and don’t consider the things of old. Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.",
+    "ref": "Isaiah 43:18-19 (WEB)"
+   },
+   {
+    "text": "Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage.",
+    "ref": "Galatians 5:1 (WEB)"
+   },
+   {
+    "text": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.",
+    "ref": "1 Corinthians 10:13 (WEB)"
+   },
+   {
+    "text": "He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.",
+    "ref": "Psalm 40:2 (WEB)"
+   },
+   {
+    "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.",
+    "ref": "Romans 8:1 (WEB)"
+   },
+   {
+    "text": "Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind and stretching forward to the things which are before, I press on toward the goal for the prize of the high calling of God in Christ Jesus.",
+    "ref": "Philippians 3:13-14 (WEB)"
+   },
+   {
+    "text": "Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.",
+    "ref": "Matthew 6:34 (WEB)"
+   },
+   {
+    "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+    "ref": "Isaiah 40:31 (WEB)"
+   },
+   {
+    "text": "I sought the LORD, and he answered me, and delivered me from all my fears.",
+    "ref": "Psalm 34:4 (WEB)"
+   }
+  ]
+ },
+ "caregiver": {
+  "id": "caregiver",
+  "group": "support",
+  "label": "Caregiver Encouragement",
+  "title": "You're doing holy work",
+  "faith": "{to}, the way you care for others is beautiful. I'm praying God refreshes you and carries you when you're tired.",
+  "gentle": "{to}, the way you care for others is beautiful. Please take a moment for yourself today. You deserve it.",
+  "prayer": "Lord, thank You for {to}'s loving care. Give them rest, help and patience, and let them feel Your care for them too. Amen.",
+  "gift": "7 days of rest for the caregiver",
+  "verses": [
+   {
+    "text": "Let’s not be weary in doing good, for we will reap in due season if we don’t give up.",
+    "ref": "Galatians 6:9 (WEB)"
+   },
+   {
+    "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+    "ref": "Matthew 11:28 (WEB)"
+   },
+   {
+    "text": "He gives power to the weak. He increases the strength of him who has no might.",
+    "ref": "Isaiah 40:29 (WEB)"
+   },
+   {
+    "text": "“The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’",
+    "ref": "Matthew 25:40 (WEB)"
+   },
+   {
+    "text": "Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved.",
+    "ref": "Psalm 55:22 (WEB)"
+   },
+   {
+    "text": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
+    "ref": "2 Corinthians 12:9 (WEB)"
+   },
+   {
+    "text": "For God is not unrighteous, so as to forget your work and the labor of love which you showed toward his name, in that you served the saints, and still do serve them.",
+    "ref": "Hebrews 6:10 (WEB)"
+   },
+   {
+    "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+    "ref": "Isaiah 40:31 (WEB)"
+   },
+   {
+    "text": "casting all your worries on him, because he cares for you.",
+    "ref": "1 Peter 5:7 (WEB)"
+   },
+   {
+    "text": "My flesh and my heart fails, but God is the strength of my heart and my portion forever.",
+    "ref": "Psalm 73:26 (WEB)"
+   },
+   {
+    "text": "Bear one another’s burdens, and so fulfill the law of Christ.",
+    "ref": "Galatians 6:2 (WEB)"
+   },
+   {
+    "text": "He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+    "ref": "Psalm 23:2-3 (WEB)"
+   }
+  ]
+ },
  "newyear": {
   "id": "newyear",
   "group": "holidays",
@@ -2406,6 +4086,1042 @@ window.FW_GIFTS = {
    "text": "Come and hear, all you who fear God. I will declare what he has done for my soul.",
    "ref": "Psalm 66:16 (WEB)",
    "thought": "Tell someone your story. It may be the hope they need."
+  }
+ ],
+ "babyshower": [
+  {
+   "text": "For you formed my inmost being. You knit me together in my mother’s womb.",
+   "ref": "Psalm 139:13 (WEB)",
+   "thought": "Before anyone saw this baby, God was forming every part."
+  },
+  {
+   "text": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+   "ref": "Psalm 139:14 (WEB)",
+   "thought": "Fearfully and wonderfully made. That is true of this little one."
+  },
+  {
+   "text": "“Before I formed you in the womb, I knew you. Before you were born, I sanctified you. I have appointed you a prophet to the nations.”",
+   "ref": "Jeremiah 1:5 (WEB)",
+   "thought": "God knew this child before the first heartbeat."
+  },
+  {
+   "text": "Behold, children are a heritage of the LORD. The fruit of the womb is his reward.",
+   "ref": "Psalm 127:3 (WEB)",
+   "thought": "Children are a gift from the Lord."
+  },
+  {
+   "text": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+   "ref": "Isaiah 40:11 (WEB)",
+   "thought": "He gently leads those who are with young."
+  },
+  {
+   "text": "I prayed for this child, and the LORD has given me my petition which I asked of him.",
+   "ref": "1 Samuel 1:27 (WEB)",
+   "thought": "Hannah prayed for her child, and God heard her."
+  },
+  {
+   "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+   "ref": "Numbers 6:24-26 (WEB)",
+   "thought": "The LORD bless you, and keep you."
+  }
+ ],
+ "dedication": [
+  {
+   "text": "I prayed for this child, and the LORD has given me my petition which I asked of him. Therefore I have also given him to the LORD. As long as he lives he is given to the LORD.” He worshiped the LORD there.",
+   "ref": "1 Samuel 1:27-28 (WEB)",
+   "thought": "Hannah gave her son back to the Lord. Today you join her."
+  },
+  {
+   "text": "He took them in his arms and blessed them, laying his hands on them.",
+   "ref": "Mark 10:16 (WEB)",
+   "thought": "Jesus took the little children in His arms and blessed them."
+  },
+  {
+   "text": "Train up a child in the way he should go, and when he is old he will not depart from it.",
+   "ref": "Proverbs 22:6 (WEB)",
+   "thought": "The little steps of faith you teach now stay with them."
+  },
+  {
+   "text": "These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.",
+   "ref": "Deuteronomy 6:6-7 (WEB)",
+   "thought": "Faith is taught at the table, on walks and at bedtime."
+  },
+  {
+   "text": "We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.",
+   "ref": "Psalm 78:4 (WEB)",
+   "thought": "Tell the next generation what God has done."
+  },
+  {
+   "text": "And Jesus increased in wisdom and stature, and in favor with God and men.",
+   "ref": "Luke 2:52 (WEB)",
+   "thought": "Jesus grew in wisdom and in favor with God. So can they."
+  },
+  {
+   "text": "If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”",
+   "ref": "Joshua 24:15 (WEB)",
+   "thought": "As for me and my house, we will serve the LORD."
+  }
+ ],
+ "adoption": [
+  {
+   "text": "having predestined us for adoption as children through Jesus Christ to himself, according to the good pleasure of his desire, to the praise of the glory of his grace, by which he freely gave us favor in the Beloved.",
+   "ref": "Ephesians 1:5-6 (WEB)",
+   "thought": "Adoption was God's idea first. He chose us to be His children."
+  },
+  {
+   "text": "For you didn’t receive the spirit of bondage again to fear, but you received the Spirit of adoption, by whom we cry, “Abba! Father!”",
+   "ref": "Romans 8:15 (WEB)",
+   "thought": "We are not slaves to fear. We call God Abba, Father."
+  },
+  {
+   "text": "So you are no longer a bondservant, but a son; and if a son, then an heir of God through Christ.",
+   "ref": "Galatians 4:7 (WEB)",
+   "thought": "No longer outsiders, but sons and daughters and heirs."
+  },
+  {
+   "text": "God sets the lonely in families. He brings out the prisoners with singing, but the rebellious dwell in a sun-scorched land.",
+   "ref": "Psalm 68:6 (WEB)",
+   "thought": "God sets the lonely in families."
+  },
+  {
+   "text": "See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.",
+   "ref": "1 John 3:1 (WEB)",
+   "thought": "See how great a love the Father has given us."
+  },
+  {
+   "text": "I will not leave you orphans. I will come to you.",
+   "ref": "John 14:18 (WEB)",
+   "thought": "I will not leave you orphans, Jesus said."
+  },
+  {
+   "text": "“Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands. Your walls are continually before me.",
+   "ref": "Isaiah 49:15-16 (WEB)",
+   "thought": "He has engraved your name on the palms of His hands."
+  }
+ ],
+ "welcomebaby": [
+  {
+   "text": "Behold, children are a heritage of the LORD. The fruit of the womb is his reward.",
+   "ref": "Psalm 127:3 (WEB)",
+   "thought": "This baby is a gift from the Lord."
+  },
+  {
+   "text": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+   "ref": "Isaiah 40:11 (WEB)",
+   "thought": "He gently carries the little ones and leads those who care for them."
+  },
+  {
+   "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+   "ref": "Lamentations 3:22-23 (WEB)",
+   "thought": "Long night? His mercies are new this morning."
+  },
+  {
+   "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+   "ref": "Matthew 11:28 (WEB)",
+   "thought": "Tired in a whole new way? Jesus says come and rest."
+  },
+  {
+   "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+   "ref": "Psalm 4:8 (WEB)",
+   "thought": "In peace you can lie down and sleep, even if it's only a little."
+  },
+  {
+   "text": "The LORD will keep you from all evil. He will keep your soul. The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+   "ref": "Psalm 121:7-8 (WEB)",
+   "thought": "He watches over your going out and your coming in."
+  },
+  {
+   "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+   "ref": "Numbers 6:24-26 (WEB)",
+   "thought": "The LORD bless you, and keep you."
+  }
+ ],
+ "grandparents": [
+  {
+   "text": "Children’s children are the crown of old men; the glory of children is their parents.",
+   "ref": "Proverbs 17:6 (WEB)",
+   "thought": "Grandchildren are the crown of the old."
+  },
+  {
+   "text": "having been reminded of the sincere faith that is in you, which lived first in your grandmother Lois and your mother Eunice and, I am persuaded, in you also.",
+   "ref": "2 Timothy 1:5 (WEB)",
+   "thought": "Timothy's faith started with his grandmother Lois."
+  },
+  {
+   "text": "But the LORD’s loving kindness is from everlasting to everlasting with those who fear him, his righteousness to children’s children, to those who keep his covenant, to those who remember to obey his precepts.",
+   "ref": "Psalm 103:17-18 (WEB)",
+   "thought": "God's lovingkindness reaches to children's children."
+  },
+  {
+   "text": "One generation will commend your works to another, and will declare your mighty acts.",
+   "ref": "Psalm 145:4 (WEB)",
+   "thought": "One generation will praise His works to another."
+  },
+  {
+   "text": "Yes, even when I am old and gray-haired, God, don’t forsake me, until I have declared your strength to the next generation, your might to everyone who is to come.",
+   "ref": "Psalm 71:18 (WEB)",
+   "thought": "Even with gray hair, there is more of His goodness to tell."
+  },
+  {
+   "text": "They will still produce fruit in old age. They will be full of sap and green, to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.",
+   "ref": "Psalm 92:14-15 (WEB)",
+   "thought": "You will still bring forth fruit in old age."
+  },
+  {
+   "text": "Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.",
+   "ref": "Isaiah 46:4 (WEB)",
+   "thought": "Even to old age, I will carry you, says the Lord."
+  }
+ ],
+ "baptismanniv": [
+  {
+   "text": "We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life.",
+   "ref": "Romans 6:4 (WEB)",
+   "thought": "Buried with Him, raised to walk in newness of life."
+  },
+  {
+   "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+   "ref": "2 Corinthians 5:17 (WEB)",
+   "thought": "The old has passed away. All things have become new."
+  },
+  {
+   "text": "For as many of you as were baptized into Christ have put on Christ.",
+   "ref": "Galatians 3:27 (WEB)",
+   "thought": "You have put on Christ like a new set of clothes."
+  },
+  {
+   "text": "I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.",
+   "ref": "Galatians 2:20 (WEB)",
+   "thought": "Christ lives in you now."
+  },
+  {
+   "text": "He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand. He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.",
+   "ref": "Psalm 40:2-3 (WEB)",
+   "thought": "He lifted you out and gave you a new song."
+  },
+  {
+   "text": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
+   "ref": "Ephesians 2:10 (WEB)",
+   "thought": "You are His workmanship, made for good works."
+  },
+  {
+   "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+   "ref": "Philippians 1:6 (WEB)",
+   "thought": "He who began a good work in you will finish it."
+  }
+ ],
+ "communion": [
+  {
+   "text": "He took bread, and when he had given thanks, he broke and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.”",
+   "ref": "Luke 22:19 (WEB)",
+   "thought": "This is My body, given for you. Do this in memory of Me."
+  },
+  {
+   "text": "When he had given thanks, he broke it and said, “Take, eat. This is my body, which is broken for you. Do this in memory of me.”",
+   "ref": "1 Corinthians 11:24 (WEB)",
+   "thought": "Communion is how we remember Him together."
+  },
+  {
+   "text": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes.",
+   "ref": "1 Corinthians 11:26 (WEB)",
+   "thought": "Every time we take it, we tell of His death until He comes."
+  },
+  {
+   "text": "Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty.",
+   "ref": "John 6:35 (WEB)",
+   "thought": "Jesus is the bread of life."
+  },
+  {
+   "text": "Greater love has no one than this, that someone lay down his life for his friends.",
+   "ref": "John 15:13 (WEB)",
+   "thought": "There is no greater love than this."
+  },
+  {
+   "text": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+   "ref": "Romans 5:8 (WEB)",
+   "thought": "He loved us before we ever came to Him."
+  },
+  {
+   "text": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him and will dine with him, and he with me.",
+   "ref": "Revelation 3:20 (WEB)",
+   "thought": "He still knocks, and still wants to share a meal with you."
+  }
+ ],
+ "confirmation": [
+  {
+   "text": "As therefore you received Christ Jesus the Lord, walk in him, rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving.",
+   "ref": "Colossians 2:6-7 (WEB)",
+   "thought": "Rooted and built up in Him, overflowing with thanks."
+  },
+  {
+   "text": "Watch! Stand firm in the faith! Be courageous! Be strong!",
+   "ref": "1 Corinthians 16:13 (WEB)",
+   "thought": "Stand firm in the faith. Be strong."
+  },
+  {
+   "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+   "ref": "1 Timothy 4:12 (WEB)",
+   "thought": "Don't let anyone look down on you because you're young."
+  },
+  {
+   "text": "Your word is a lamp to my feet, and a light for my path.",
+   "ref": "Psalm 119:105 (WEB)",
+   "thought": "His Word lights the next step."
+  },
+  {
+   "text": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+   "ref": "Romans 12:2 (WEB)",
+   "thought": "Be changed by the renewing of your mind."
+  },
+  {
+   "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+   "ref": "Joshua 1:9 (WEB)",
+   "thought": "Be strong and courageous. God goes with you."
+  },
+  {
+   "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.",
+   "ref": "2 Peter 3:18 (WEB)",
+   "thought": "Keep growing in the grace and knowledge of Jesus."
+  }
+ ],
+ "salvationbday": [
+  {
+   "text": "Jesus answered him, “Most certainly I tell you, unless one is born anew, he can’t see God’s Kingdom.”",
+   "ref": "John 3:3 (WEB)",
+   "thought": "Jesus called it being born again. Today is that birthday."
+  },
+  {
+   "text": "Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.”",
+   "ref": "Luke 15:10 (WEB)",
+   "thought": "Heaven rejoiced the day you came home."
+  },
+  {
+   "text": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.",
+   "ref": "Ephesians 2:8-9 (WEB)",
+   "thought": "Saved by grace, through faith. A gift, not something earned."
+  },
+  {
+   "text": "But as many as received him, to them he gave the right to become God’s children, to those who believe in his name: who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.",
+   "ref": "John 1:12-13 (WEB)",
+   "thought": "He gave you the right to be called a child of God."
+  },
+  {
+   "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.",
+   "ref": "Romans 8:1 (WEB)",
+   "thought": "There is no condemnation for those in Christ Jesus."
+  },
+  {
+   "text": "who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love, in whom we have our redemption, the forgiveness of our sins.",
+   "ref": "Colossians 1:13-14 (WEB)",
+   "thought": "He brought you out of darkness into His kingdom."
+  },
+  {
+   "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+   "ref": "Philippians 1:6 (WEB)",
+   "thought": "He isn't finished with you yet."
+  }
+ ],
+ "ordination": [
+  {
+   "text": "I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+   "ref": "Isaiah 6:8 (WEB)",
+   "thought": "Here I am. Send me."
+  },
+  {
+   "text": "I will give you shepherds according to my heart, who will feed you with knowledge and understanding.",
+   "ref": "Jeremiah 3:15 (WEB)",
+   "thought": "God gives His people shepherds after His own heart."
+  },
+  {
+   "text": "shepherd the flock of God which is among you, exercising the oversight, not under compulsion, but voluntarily; not for dishonest gain, but willingly; not as lording it over those entrusted to you, but making yourselves examples to the flock. When the chief Shepherd is revealed, you will receive the crown of glory that doesn’t fade away.",
+   "ref": "1 Peter 5:2-4 (WEB)",
+   "thought": "Shepherd willingly, and the Chief Shepherd will reward you."
+  },
+  {
+   "text": "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",
+   "ref": "2 Timothy 4:2 (WEB)",
+   "thought": "Preach the Word, in season and out of season."
+  },
+  {
+   "text": "Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.",
+   "ref": "2 Timothy 2:15 (WEB)",
+   "thought": "Handle the Word of truth with care."
+  },
+  {
+   "text": "But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God and not from ourselves.",
+   "ref": "2 Corinthians 4:7 (WEB)",
+   "thought": "The treasure is in clay jars, so the power is clearly God's."
+  },
+  {
+   "text": "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.",
+   "ref": "1 Corinthians 15:58 (WEB)",
+   "thought": "Your labor in the Lord is never in vain."
+  }
+ ],
+ "pastor": [
+  {
+   "text": "We always give thanks to God for all of you, mentioning you in our prayers, remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+   "ref": "1 Thessalonians 1:2-3 (WEB)",
+   "thought": "I always thank God for you."
+  },
+  {
+   "text": "But we beg you, brothers, to know those who labor among you, and are over you in the Lord and admonish you, and to respect and honor them in love for their work’s sake. Be at peace among yourselves.",
+   "ref": "1 Thessalonians 5:12-13 (WEB)",
+   "thought": "Those who labor among us deserve love and honor."
+  },
+  {
+   "text": "And how will they preach unless they are sent? As it is written: “How beautiful are the feet of those who preach the Good News of peace, who bring glad tidings of good things!”",
+   "ref": "Romans 10:15 (WEB)",
+   "thought": "How beautiful are the feet of those who bring good news."
+  },
+  {
+   "text": "For God is not unrighteous, so as to forget your work and the labor of love which you showed toward his name, in that you served the saints, and still do serve them.",
+   "ref": "Hebrews 6:10 (WEB)",
+   "thought": "God won't forget the love you've shown His people."
+  },
+  {
+   "text": "Let’s not be weary in doing good, for we will reap in due season if we don’t give up.",
+   "ref": "Galatians 6:9 (WEB)",
+   "thought": "Don't grow weary in doing good. The harvest is coming."
+  },
+  {
+   "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+   "ref": "Isaiah 40:31 (WEB)",
+   "thought": "Those who wait on the LORD renew their strength."
+  },
+  {
+   "text": "When the chief Shepherd is revealed, you will receive the crown of glory that doesn’t fade away.",
+   "ref": "1 Peter 5:4 (WEB)",
+   "thought": "When the Chief Shepherd appears, a crown of glory waits."
+  }
+ ],
+ "churchanniv": [
+  {
+   "text": "Then Samuel took a stone and set it between Mizpah and Shen, and called its name Ebenezer, saying, “The LORD helped us until now.”",
+   "ref": "1 Samuel 7:12 (WEB)",
+   "thought": "Hitherto has the LORD helped us."
+  },
+  {
+   "text": "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+   "ref": "Psalm 100:5 (WEB)",
+   "thought": "His faithfulness lasts through all generations."
+  },
+  {
+   "text": "I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.",
+   "ref": "Matthew 16:18 (WEB)",
+   "thought": "Jesus is building His church."
+  },
+  {
+   "text": "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart, praising God and having favor with all the people. The Lord added to the assembly day by day those who were being saved.",
+   "ref": "Acts 2:46-47 (WEB)",
+   "thought": "Day by day, together, with glad hearts."
+  },
+  {
+   "text": "Let’s consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.",
+   "ref": "Hebrews 10:24-25 (WEB)",
+   "thought": "Keep meeting together and encouraging one another."
+  },
+  {
+   "text": "Now you are the body of Christ, and members individually.",
+   "ref": "1 Corinthians 12:27 (WEB)",
+   "thought": "Together we are the body of Christ."
+  },
+  {
+   "text": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us, to him be the glory in the assembly and in Christ Jesus to all generations, forever and ever. Amen.",
+   "ref": "Ephesians 3:20-21 (WEB)",
+   "thought": "He can do far more than we ask or imagine."
+  }
+ ],
+ "mission": [
+  {
+   "text": "I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+   "ref": "Isaiah 6:8 (WEB)",
+   "thought": "Here I am. Send me."
+  },
+  {
+   "text": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.",
+   "ref": "Matthew 28:19-20 (WEB)",
+   "thought": "Go, and remember: I am with you always."
+  },
+  {
+   "text": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
+   "ref": "Acts 1:8 (WEB)",
+   "thought": "You'll receive power when the Holy Spirit comes on you."
+  },
+  {
+   "text": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
+   "ref": "Deuteronomy 31:8 (WEB)",
+   "thought": "The LORD goes before you. Don't be afraid."
+  },
+  {
+   "text": "How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”",
+   "ref": "Isaiah 52:7 (WEB)",
+   "thought": "How beautiful on the mountains are those who bring good news."
+  },
+  {
+   "text": "praying together for us also, that God may open to us a door for the word, to speak the mystery of Christ, for which I am also in bonds, that I may reveal it as I ought to speak.",
+   "ref": "Colossians 4:3-4 (WEB)",
+   "thought": "Pray for open doors to share the Word."
+  },
+  {
+   "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+   "ref": "Psalm 121:8 (WEB)",
+   "thought": "He keeps your going out and your coming in."
+  }
+ ],
+ "welcomechurch": [
+  {
+   "text": "So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God, being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone; in whom the whole building, fitted together, grows into a holy temple in the Lord; in whom you also are built together for a habitation of God in the Spirit.",
+   "ref": "Ephesians 2:19-22 (WEB)",
+   "thought": "No longer strangers, but members of God's household."
+  },
+  {
+   "text": "Therefore accept one another, even as Christ also accepted you, to the glory of God.",
+   "ref": "Romans 15:7 (WEB)",
+   "thought": "Christ welcomed you. We welcome you too."
+  },
+  {
+   "text": "Now you are the body of Christ, and members individually.",
+   "ref": "1 Corinthians 12:27 (WEB)",
+   "thought": "You are part of the body. We need you."
+  },
+  {
+   "text": "As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.",
+   "ref": "1 Peter 4:10 (WEB)",
+   "thought": "You have a gift to share with this family."
+  },
+  {
+   "text": "Bear one another’s burdens, and so fulfill the law of Christ.",
+   "ref": "Galatians 6:2 (WEB)",
+   "thought": "We carry each other's burdens here."
+  },
+  {
+   "text": "By this everyone will know that you are my disciples, if you have love for one another.”",
+   "ref": "John 13:35 (WEB)",
+   "thought": "People will know us by our love."
+  },
+  {
+   "text": "A Song of Ascents. By David. See how good and how pleasant it is for brothers to live together in unity!",
+   "ref": "Psalm 133:1 (WEB)",
+   "thought": "How good and pleasant it is to live together in unity."
+  }
+ ],
+ "engagement": [
+  {
+   "text": "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up.",
+   "ref": "Ecclesiastes 4:9-10 (WEB)",
+   "thought": "Two are better than one."
+  },
+  {
+   "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+   "ref": "Ecclesiastes 4:12 (WEB)",
+   "thought": "A cord of three strands is not quickly broken."
+  },
+  {
+   "text": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things.",
+   "ref": "1 Corinthians 13:4-7 (WEB)",
+   "thought": "Love is patient and kind."
+  },
+  {
+   "text": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+   "ref": "Ruth 1:16 (WEB)",
+   "thought": "Where you go, I will go."
+  },
+  {
+   "text": "Above all these things, walk in love, which is the bond of perfection.",
+   "ref": "Colossians 3:14 (WEB)",
+   "thought": "Above all, put on love."
+  },
+  {
+   "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+   "ref": "Proverbs 3:5-6 (WEB)",
+   "thought": "Trust Him with every plan you're making."
+  },
+  {
+   "text": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned.",
+   "ref": "Song of Solomon 8:7 (WEB)",
+   "thought": "Many waters can't quench love."
+  }
+ ],
+ "bridalshower": [
+  {
+   "text": "Who can find a worthy woman? For her value is far above rubies. The heart of her husband trusts in her. He shall have no lack of gain.",
+   "ref": "Proverbs 31:10-11 (WEB)",
+   "thought": "A woman of strength is worth more than rubies."
+  },
+  {
+   "text": "Strength and dignity are her clothing. She laughs at the time to come.",
+   "ref": "Proverbs 31:25 (WEB)",
+   "thought": "She is clothed with strength and dignity."
+  },
+  {
+   "text": "He brought me to the banquet hall. His banner over me is love.",
+   "ref": "Song of Solomon 2:4 (WEB)",
+   "thought": "His banner over me is love."
+  },
+  {
+   "text": "bears all things, believes all things, hopes all things, and endures all things.",
+   "ref": "1 Corinthians 13:7 (WEB)",
+   "thought": "Love bears all things and hopes all things."
+  },
+  {
+   "text": "This I pray, that your love may abound yet more and more in knowledge and all discernment, so that you may approve the things that are excellent, that you may be sincere and without offense to the day of Christ, being filled with the fruits of righteousness which are through Jesus Christ, to the glory and praise of God.",
+   "ref": "Philippians 1:9-11 (WEB)",
+   "thought": "May your love grow more and more."
+  },
+  {
+   "text": "Charm is deceitful, and beauty is vain; but a woman who fears the LORD, she shall be praised.",
+   "ref": "Proverbs 31:30 (WEB)",
+   "thought": "A woman who fears the LORD shall be praised."
+  },
+  {
+   "text": "‘The LORD bless you, and keep you. The LORD make his face to shine on you, and be gracious to you. The LORD lift up his face toward you, and give you peace.’",
+   "ref": "Numbers 6:24-26 (WEB)",
+   "thought": "The LORD bless you, and keep you."
+  }
+ ],
+ "anniversary": [
+  {
+   "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+   "ref": "Ecclesiastes 4:12 (WEB)",
+   "thought": "A cord of three strands is not quickly broken."
+  },
+  {
+   "text": "bears all things, believes all things, hopes all things, and endures all things. Love never fails. But where there are prophecies, they will be done away with. Where there are various languages, they will cease. Where there is knowledge, it will be done away with.",
+   "ref": "1 Corinthians 13:7-8 (WEB)",
+   "thought": "Love never fails."
+  },
+  {
+   "text": "with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace.",
+   "ref": "Ephesians 4:2-3 (WEB)",
+   "thought": "Gentle and patient, bearing with one another in love."
+  },
+  {
+   "text": "And above all things be earnest in your love among yourselves, for love covers a multitude of sins.",
+   "ref": "1 Peter 4:8 (WEB)",
+   "thought": "Above all, keep loving each other deeply."
+  },
+  {
+   "text": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart. So you will find favor, and good understanding in the sight of God and man.",
+   "ref": "Proverbs 3:3-4 (WEB)",
+   "thought": "Bind kindness and truth around your neck."
+  },
+  {
+   "text": "Above all these things, walk in love, which is the bond of perfection.",
+   "ref": "Colossians 3:14 (WEB)",
+   "thought": "Love binds everything together."
+  },
+  {
+   "text": "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+   "ref": "Psalm 100:5 (WEB)",
+   "thought": "His faithfulness lasts through every year."
+  }
+ ],
+ "vowrenewal": [
+  {
+   "text": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+   "ref": "Ruth 1:16 (WEB)",
+   "thought": "Where you go, I will go. Still."
+  },
+  {
+   "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+   "ref": "Lamentations 3:22-23 (WEB)",
+   "thought": "His mercies are new every morning, and love can be too."
+  },
+  {
+   "text": "Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.",
+   "ref": "Isaiah 43:19 (WEB)",
+   "thought": "God is doing a new thing."
+  },
+  {
+   "text": "bears all things, believes all things, hopes all things, and endures all things. Love never fails. But where there are prophecies, they will be done away with. Where there are various languages, they will cease. Where there is knowledge, it will be done away with.",
+   "ref": "1 Corinthians 13:7-8 (WEB)",
+   "thought": "Love never fails."
+  },
+  {
+   "text": "with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace.",
+   "ref": "Ephesians 4:2-3 (WEB)",
+   "thought": "Keep bearing with one another in love."
+  },
+  {
+   "text": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+   "ref": "Philippians 1:6 (WEB)",
+   "thought": "He who began a good work will finish it."
+  },
+  {
+   "text": "If a man prevails against one who is alone, two shall withstand him; and a threefold cord is not quickly broken.",
+   "ref": "Ecclesiastes 4:12 (WEB)",
+   "thought": "A cord of three strands is not quickly broken."
+  }
+ ],
+ "newhome": [
+  {
+   "text": "Unless the LORD builds the house, they who build it labor in vain. Unless the LORD watches over the city, the watchman guards it in vain.",
+   "ref": "Psalm 127:1 (WEB)",
+   "thought": "Unless the LORD builds the house, the builders labor in vain."
+  },
+  {
+   "text": "Through wisdom a house is built; by understanding it is established; by knowledge the rooms are filled with all rare and beautiful treasure.",
+   "ref": "Proverbs 24:3-4 (WEB)",
+   "thought": "By wisdom a house is built, and filled with precious things."
+  },
+  {
+   "text": "Better is a dinner of herbs, where love is, than a fattened calf with hatred.",
+   "ref": "Proverbs 15:17 (WEB)",
+   "thought": "A simple meal where love is beats any feast."
+  },
+  {
+   "text": "Into whatever house you enter, first say, ‘Peace be to this house.’",
+   "ref": "Luke 10:5 (WEB)",
+   "thought": "Peace be to this house."
+  },
+  {
+   "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+   "ref": "Psalm 4:8 (WEB)",
+   "thought": "In peace you can lie down and sleep here."
+  },
+  {
+   "text": "contributing to the needs of the saints, and given to hospitality.",
+   "ref": "Romans 12:13 (WEB)",
+   "thought": "Open the door. Share what you have."
+  },
+  {
+   "text": "If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”",
+   "ref": "Joshua 24:15 (WEB)",
+   "thought": "As for me and my house, we will serve the LORD."
+  }
+ ],
+ "newjob": [
+  {
+   "text": "Commit your deeds to the LORD, and your plans shall succeed.",
+   "ref": "Proverbs 16:3 (WEB)",
+   "thought": "Commit your work to the LORD."
+  },
+  {
+   "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+   "ref": "James 1:5 (WEB)",
+   "thought": "Need wisdom on day one? Ask. He gives generously."
+  },
+  {
+   "text": "And whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.",
+   "ref": "Colossians 3:23-24 (WEB)",
+   "thought": "Work with all your heart, as for the Lord."
+  },
+  {
+   "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+   "ref": "Joshua 1:9 (WEB)",
+   "thought": "Nervous? God goes with you into this new place."
+  },
+  {
+   "text": "Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
+   "ref": "Matthew 5:16 (WEB)",
+   "thought": "Let your light shine where you work."
+  },
+  {
+   "text": "I can do all things through Christ who strengthens me.",
+   "ref": "Philippians 4:13 (WEB)",
+   "thought": "You can do all things through Christ who strengthens you."
+  },
+  {
+   "text": "Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.",
+   "ref": "Psalm 90:17 (WEB)",
+   "thought": "May He establish the work of your hands."
+  }
+ ],
+ "retirement": [
+  {
+   "text": "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end.",
+   "ref": "Ecclesiastes 3:11 (WEB)",
+   "thought": "He makes everything beautiful in its time."
+  },
+  {
+   "text": "“His lord said to him, ‘Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.’",
+   "ref": "Matthew 25:21 (WEB)",
+   "thought": "Well done, good and faithful servant."
+  },
+  {
+   "text": "I have fought the good fight. I have finished the course. I have kept the faith.",
+   "ref": "2 Timothy 4:7 (WEB)",
+   "thought": "You have finished the race well."
+  },
+  {
+   "text": "They will still produce fruit in old age. They will be full of sap and green, to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.",
+   "ref": "Psalm 92:14-15 (WEB)",
+   "thought": "You'll still bear fruit in this season."
+  },
+  {
+   "text": "Yes, even when I am old and gray-haired, God, don’t forsake me, until I have declared your strength to the next generation, your might to everyone who is to come.",
+   "ref": "Psalm 71:18 (WEB)",
+   "thought": "There's still more of God's goodness to tell."
+  },
+  {
+   "text": "Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.",
+   "ref": "Isaiah 46:4 (WEB)",
+   "thought": "Even to old age, He will carry you."
+  },
+  {
+   "text": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+   "ref": "Psalm 16:11 (WEB)",
+   "thought": "In His presence is fullness of joy."
+  }
+ ],
+ "school": [
+  {
+   "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+   "ref": "Joshua 1:9 (WEB)",
+   "thought": "First day nerves? God goes with you."
+  },
+  {
+   "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+   "ref": "James 1:5 (WEB)",
+   "thought": "Stuck on something? Ask God for wisdom."
+  },
+  {
+   "text": "For the LORD gives wisdom. Out of his mouth comes knowledge and understanding.",
+   "ref": "Proverbs 2:6 (WEB)",
+   "thought": "The LORD gives wisdom and understanding."
+  },
+  {
+   "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+   "ref": "Philippians 4:6 (WEB)",
+   "thought": "Bring every worry to God, even test worries."
+  },
+  {
+   "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+   "ref": "1 Timothy 4:12 (WEB)",
+   "thought": "You can be an example, even while you're young."
+  },
+  {
+   "text": "I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.",
+   "ref": "Psalm 32:8 (WEB)",
+   "thought": "He will teach you and guide you."
+  },
+  {
+   "text": "And Jesus increased in wisdom and stature, and in favor with God and men.",
+   "ref": "Luke 2:52 (WEB)",
+   "thought": "Jesus grew in wisdom too."
+  }
+ ],
+ "movingaway": [
+  {
+   "text": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
+   "ref": "Deuteronomy 31:8 (WEB)",
+   "thought": "The LORD goes before you. He won't leave you."
+  },
+  {
+   "text": "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.”",
+   "ref": "Genesis 28:15 (WEB)",
+   "thought": "I am with you and will keep you wherever you go."
+  },
+  {
+   "text": "If I take the wings of the dawn, and settle in the uttermost parts of the sea, even there your hand will lead me, and your right hand will hold me.",
+   "ref": "Psalm 139:9-10 (WEB)",
+   "thought": "Even in the farthest place, His hand will lead you."
+  },
+  {
+   "text": "Behold, I will do a new thing. It springs out now. Don’t you know it? I will even make a way in the wilderness, and rivers in the desert.",
+   "ref": "Isaiah 43:19 (WEB)",
+   "thought": "God is doing a new thing."
+  },
+  {
+   "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+   "ref": "Proverbs 3:5-6 (WEB)",
+   "thought": "Trust Him with the road ahead."
+  },
+  {
+   "text": "We always give thanks to God for all of you, mentioning you in our prayers, remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.",
+   "ref": "1 Thessalonians 1:2-3 (WEB)",
+   "thought": "I thank God every time I remember you."
+  },
+  {
+   "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+   "ref": "Psalm 121:8 (WEB)",
+   "thought": "He keeps your going out and your coming in."
+  }
+ ],
+ "surgery": [
+  {
+   "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+   "ref": "Isaiah 41:10 (WEB)",
+   "thought": "Don't be afraid. God holds you with His hand."
+  },
+  {
+   "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+   "ref": "Philippians 4:6-7 (WEB)",
+   "thought": "Hand Him the worry. His peace will guard your heart."
+  },
+  {
+   "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+   "ref": "Psalm 4:8 (WEB)",
+   "thought": "You can rest. He keeps you safe."
+  },
+  {
+   "text": "LORD my God, I cried to you, and you have healed me.",
+   "ref": "Psalm 30:2 (WEB)",
+   "thought": "I cried to You, and You healed me."
+  },
+  {
+   "text": "Heal me, O LORD, and I will be healed. Save me, and I will be saved; for you are my praise.",
+   "ref": "Jeremiah 17:14 (WEB)",
+   "thought": "Heal me, O LORD, and I shall be healed."
+  },
+  {
+   "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+   "ref": "Isaiah 40:31 (WEB)",
+   "thought": "Strength comes back to those who wait on Him."
+  },
+  {
+   "text": "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers.",
+   "ref": "3 John 1:2 (WEB)",
+   "thought": "Praying you are in health, in body and soul."
+  }
+ ],
+ "deployment": [
+  {
+   "text": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of the LORD, “He is my refuge and my fortress; my God, in whom I trust.”",
+   "ref": "Psalm 91:1-2 (WEB)",
+   "thought": "He is your refuge and your fortress."
+  },
+  {
+   "text": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+   "ref": "Joshua 1:9 (WEB)",
+   "thought": "Be strong and courageous. God is with you wherever you go."
+  },
+  {
+   "text": "The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+   "ref": "Psalm 18:2 (WEB)",
+   "thought": "The LORD is your rock and your shield."
+  },
+  {
+   "text": "If I take the wings of the dawn, and settle in the uttermost parts of the sea, even there your hand will lead me, and your right hand will hold me.",
+   "ref": "Psalm 139:9-10 (WEB)",
+   "thought": "Even in the farthest place, His hand holds you."
+  },
+  {
+   "text": "Finally, be strong in the Lord and in the strength of his might.",
+   "ref": "Ephesians 6:10 (WEB)",
+   "thought": "Be strong in the Lord and in His mighty power."
+  },
+  {
+   "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+   "ref": "Philippians 4:7 (WEB)",
+   "thought": "His peace will guard your heart and mind."
+  },
+  {
+   "text": "The LORD will keep you from all evil. He will keep your soul. The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+   "ref": "Psalm 121:7-8 (WEB)",
+   "thought": "He watches over your going out and your coming home."
+  }
+ ],
+ "homesoldier": [
+  {
+   "text": "The LORD has done great things for us, and we are glad.",
+   "ref": "Psalm 126:3 (WEB)",
+   "thought": "The LORD has done great things for us, and we are glad."
+  },
+  {
+   "text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+   "ref": "Psalm 121:8 (WEB)",
+   "thought": "He kept your going out and your coming home."
+  },
+  {
+   "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+   "ref": "Matthew 11:28 (WEB)",
+   "thought": "Come and rest, Jesus says."
+  },
+  {
+   "text": "He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+   "ref": "Psalm 23:2-3 (WEB)",
+   "thought": "Green pastures, still waters, a restored soul."
+  },
+  {
+   "text": "You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.",
+   "ref": "Isaiah 26:3 (WEB)",
+   "thought": "Perfect peace for a mind that rests on Him."
+  },
+  {
+   "text": "In peace I will both lay myself down and sleep, for you alone, LORD, make me live in safety.",
+   "ref": "Psalm 4:8 (WEB)",
+   "thought": "In peace you can lie down and sleep."
+  },
+  {
+   "text": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+   "ref": "Psalm 136:1 (WEB)",
+   "thought": "Give thanks to the LORD, for He is good."
+  }
+ ],
+ "recovery": [
+  {
+   "text": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+   "ref": "Lamentations 3:22-23 (WEB)",
+   "thought": "His mercies are new every single morning."
+  },
+  {
+   "text": "Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.",
+   "ref": "Matthew 6:34 (WEB)",
+   "thought": "Just today. Tomorrow can wait."
+  },
+  {
+   "text": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.",
+   "ref": "1 Corinthians 10:13 (WEB)",
+   "thought": "When it's hard, God makes a way through."
+  },
+  {
+   "text": "Stand firm therefore in the liberty by which Christ has made us free, and don’t be entangled again with a yoke of bondage.",
+   "ref": "Galatians 5:1 (WEB)",
+   "thought": "Christ set you free. Stand firm in it."
+  },
+  {
+   "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.",
+   "ref": "Romans 8:1 (WEB)",
+   "thought": "No condemnation. Not one bit."
+  },
+  {
+   "text": "He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.",
+   "ref": "Psalm 40:2 (WEB)",
+   "thought": "He lifted you out and set your feet on a rock."
+  },
+  {
+   "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+   "ref": "2 Corinthians 5:17 (WEB)",
+   "thought": "The old has passed away. All things have become new."
+  }
+ ],
+ "caregiver": [
+  {
+   "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+   "ref": "Matthew 11:28 (WEB)",
+   "thought": "You care for everyone else. Jesus wants to care for you."
+  },
+  {
+   "text": "He gives power to the weak. He increases the strength of him who has no might.",
+   "ref": "Isaiah 40:29 (WEB)",
+   "thought": "He gives power to the faint and strength to the weary."
+  },
+  {
+   "text": "Let’s not be weary in doing good, for we will reap in due season if we don’t give up.",
+   "ref": "Galatians 6:9 (WEB)",
+   "thought": "Don't grow weary in doing good."
+  },
+  {
+   "text": "“The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’",
+   "ref": "Matthew 25:40 (WEB)",
+   "thought": "When you care for others, you're caring for Jesus."
+  },
+  {
+   "text": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
+   "ref": "2 Corinthians 12:9 (WEB)",
+   "thought": "His grace is enough, even on the hardest day."
+  },
+  {
+   "text": "casting all your worries on him, because he cares for you.",
+   "ref": "1 Peter 5:7 (WEB)",
+   "thought": "Hand Him your worries. He cares for you."
+  },
+  {
+   "text": "He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+   "ref": "Psalm 23:2-3 (WEB)",
+   "thought": "He leads you beside still waters and restores your soul."
   }
  ],
  "newyear": [

@@ -16,7 +16,9 @@ function readCard() {
 }
 // Remove hidden control characters but keep line breaks. Text is always shown with textContent
 // (or escaped), so symbols like "<3" stay as the sender typed them.
-const clean = (s, n) => String(s ?? "").replace(/\r\n?/g, "\n").replace(/[\u0000-\u0009\u000B-\u001F\u007F]/g, "").replace(/\n{3,}/g, "\n\n").slice(0, n).trim();
+// Cuts to n UTF-16 units without splitting an emoji in half.
+const safeSlice = (s, n) => { if (s.length <= n) return s; let out = ""; for (const ch of s) { if (out.length + ch.length > n) break; out += ch; } return out; };
+const clean = (s, n) => safeSlice(String(s ?? "").replace(/\r\n?/g, "\n").replace(/[\u0000-\u0009\u000B-\u001F\u007F]/g, "").replace(/\n{3,}/g, "\n\n"), n).trim();
 const oneLine = (s) => s.replace(/\s*\n\s*/g, " ");
 
 const card = readCard();
