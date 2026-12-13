@@ -64,7 +64,10 @@ $("msg").textContent = msg;
 // If the verse can't be loaded, the card simply shows no verse rather than one the sender didn't pick.
 const OWN = /^([1-3]?[A-Z]{2,3}) (\d{1,3}):(\d{1,3})(?:-(\d{1,3}))?$/;
 const own = typeof c.cv === "string" && c.cv.match(OWN);
-function showVerseText(text, ref) { $("verse").hidden = false; $("vtext").textContent = `“${text}”`; $("vref").textContent = ref; }
+// Some verses already begin with the speaker's quote mark ("Come to me..."). Drop the verse's own
+// outer marks so the card shows one pair, not two.
+const unquote = (t) => String(t).replace(/^[“"‘']+/, "").replace(/[”"’']+$/, "");
+function showVerseText(text, ref) { $("verse").hidden = false; $("vtext").textContent = `“${unquote(text)}”`; $("vref").textContent = ref; }
 async function loadOwnVerse([, book, ch, a, e]) {
   const base = new URL("../bible/web/", location.href);
   const meta = await (await fetch(new URL("meta.json", base))).json();
@@ -299,7 +302,7 @@ $("keep").addEventListener("click", async () => {
     let y = wrap(x, occ.title, W / 2, 740, 920, 76);
     x.fillStyle = "#8a6a12"; x.font = "600 34px Inter, sans-serif"; if (greeting) { y = wrap(x, greeting, W / 2, y + 10, 920, 46) + 24; } else y += 20;
     x.fillStyle = "#14231d"; x.font = "400 36px Inter, sans-serif"; y = wrap(x, msg, W / 2, y, 900, 52);
-    if (showVerse) { const vt = $("vtext").textContent || `“${verse.text}”`, vr = $("vref").textContent || verse.ref; x.fillStyle = "#0F3B2E"; x.font = "italic 500 32px 'Playfair Display', Georgia, serif"; y = wrap(x, vt, W / 2, y + 30, 880, 46); x.fillStyle = "#4f6f55"; x.font = "700 26px Inter, sans-serif"; y = wrap(x, vr, W / 2, y + 6, 880, 34) + 16; }
+    if (showVerse) { const vt = $("vtext").textContent || `“${unquote(verse.text)}”`, vr = $("vref").textContent || verse.ref; x.fillStyle = "#0F3B2E"; x.font = "italic 500 32px 'Playfair Display', Georgia, serif"; y = wrap(x, vt, W / 2, y + 30, 880, 46); x.fillStyle = "#4f6f55"; x.font = "700 26px Inter, sans-serif"; y = wrap(x, vr, W / 2, y + 6, 880, 34) + 16; }
     if (prayer) { x.fillStyle = "#8a6a12"; x.font = "700 24px Inter, sans-serif"; x.fillText("A PRAYER FOR YOU", W / 2, y + 30); x.fillStyle = "#14231d"; x.font = "400 30px Inter, sans-serif"; y = wrap(x, prayer, W / 2, y + 76, 880, 42) + 10; }
     x.fillStyle = "#0F3B2E"; x.font = "italic 600 44px 'Playfair Display', Georgia, serif"; y = wrap(x, signoff, W / 2, y + 60, 920, 56) - 116;
     const FH = Math.min(H, Math.max(1350, y + 170));
