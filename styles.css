@@ -276,4 +276,6 @@ footer .pending { background: rgba(212,175,55,.15); color: var(--gold); border-c
 
 .web-cta { margin: 22px 0 8px; }
 .web-cta .btn { height: 54px; font-size: 17px; }
+.web-cta .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero .web-cta .btn.ghost { color: #fff; border-color: rgba(255,255,255,.85); background: rgba(15,59,46,.35); }
 .web-cta .note { font-size: 13.5px; margin-top: 8px; color: rgba(255,255,255,.8); }
