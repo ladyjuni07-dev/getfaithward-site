@@ -273,3 +273,7 @@ footer .pending { background: rgba(212,175,55,.15); color: var(--gold); border-c
 .vplay:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 .vframe.playing .vplay { display: none; }
 .vcredit { max-width: 640px; margin: 40px auto 0; text-align: center; font-size: 13px; line-height: 1.55; color: #4a5a52; }
+
+.web-cta { margin: 22px 0 8px; }
+.web-cta .btn { height: 54px; font-size: 17px; }
+.web-cta .note { font-size: 13.5px; margin-top: 8px; color: rgba(255,255,255,.8); }
