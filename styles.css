@@ -349,4 +349,7 @@ section.block { padding: 72px 0; }
 .offer b { font-weight: 800; }
 .offer u { white-space: nowrap; text-underline-offset: 3px; }
 .offer:focus-visible { outline: 3px solid #0A2A21; outline-offset: -5px; }
-#membership { scroll-margin-top: 92px; }
+#membership { scroll-margin-top: 112px; }
+/* The longer price label sits above the heading at every width, so it never covers it */
+.plan.plus .soon { position: static; display: inline-block; margin-bottom: 12px; }
+.plan.plus h3 { padding-right: 0; }
