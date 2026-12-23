@@ -349,3 +349,4 @@ section.block { padding: 72px 0; }
 .offer b { font-weight: 800; }
 .offer u { white-space: nowrap; text-underline-offset: 3px; }
 .offer:focus-visible { outline: 3px solid #0A2A21; outline-offset: -5px; }
+#membership { scroll-margin-top: 92px; }
