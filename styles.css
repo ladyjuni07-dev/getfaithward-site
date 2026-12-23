@@ -343,3 +343,9 @@ section.block { padding: 72px 0; }
 .selah > * { min-width: 0; }
 .poses { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 @media (max-width: 359px) { .poses { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Offer bar above the menu on the homepage */
+.offer { display: block; background: var(--gold); color: #0A2A21; text-align: center; padding: 12px 16px; font-size: 16px; line-height: 1.35; font-weight: 600; text-decoration: none; }
+.offer b { font-weight: 800; }
+.offer u { white-space: nowrap; text-underline-offset: 3px; }
+.offer:focus-visible { outline: 3px solid #0A2A21; outline-offset: -5px; }
