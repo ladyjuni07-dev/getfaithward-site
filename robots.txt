@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getevenhere.com/sitemap.xml
