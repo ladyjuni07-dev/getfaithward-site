@@ -3,6 +3,13 @@ const SUPABASE_URL = "https://pmjhctxeoudnytplumam.supabase.co";
 const SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBtamhjdHhlb3Vkbnl0cGx1bWFtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM0NjA4NDcsImV4cCI6MjEwOTAzNjg0N30.4C0kBhcfG7Mq6h-3CwZCPQQlOwBxUENsENnAdKdUWBk"; // public anon key; the table only allows inserts
 document.documentElement.classList.remove("no-js");
 
+// The Founding Member yearly price ends after January 31, 2027, once it's midnight everywhere in the U.S.
+// Must match FOUNDING_ENDS in the Stripe function and the app.
+if (Date.now() >= Date.parse("2027-02-01T10:00:00Z")) {
+  document.querySelectorAll("[data-founding]").forEach((e) => { e.hidden = true; });
+  document.querySelectorAll("[data-regular]").forEach((e) => { e.hidden = false; });
+}
+
 const nav = document.querySelector(".nav");
 const onScroll = () => nav && nav.classList.toggle("scrolled", window.scrollY > 8);
 addEventListener("scroll", onScroll, { passive: true });

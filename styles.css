@@ -353,3 +353,5 @@ section.block { padding: 72px 0; }
 /* The longer price label sits above the heading at every width, so it never covers it */
 .plan.plus .soon { position: static; display: inline-block; margin-bottom: 12px; }
 .plan.plus h3 { padding-right: 0; }
+
+[data-founding][hidden], [data-regular][hidden] { display: none !important; }
