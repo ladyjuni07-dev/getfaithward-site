@@ -30,6 +30,15 @@
 <script>
 (function () {
   var h = new URLSearchParams(location.hash.slice(1)), q = new URLSearchParams(location.search);
+  // Confirmed a new account: hand the sign-in to the web app, which finishes it (app: pages/confirmed.tsx).
+  if (h.get("type") === "signup" && h.get("access_token") && h.get("refresh_token")) {
+    try {
+      sessionStorage.setItem("even-here-confirm", JSON.stringify({ access: h.get("access_token"), refresh: h.get("refresh_token") }));
+      history.replaceState(null, "", location.pathname);
+      location.replace("app/#/confirmed");
+      return;
+    } catch (e) { /* storage blocked: show the page below */ }
+  }
   var err = h.get("error_description") || q.get("error_description") || h.get("error") || q.get("error");
   if (err) { document.getElementById("ok").hidden = true; document.getElementById("bad").hidden = false; }
   if (location.hash || location.search) history.replaceState(null, "", location.pathname);
