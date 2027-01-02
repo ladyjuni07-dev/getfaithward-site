@@ -382,6 +382,10 @@ section.block { padding: 72px 0; }
 .f-start label { display: block; font-weight: 700; margin-bottom: 6px; }
 .f-start input { height: 52px; min-width: 210px; padding: 0 14px; border: 2px solid var(--forest); border-radius: 14px; background: #fff; color: var(--ink); font: 600 16px var(--sans); }
 #fsay { font-weight: 700; color: var(--forest); font-size: 17px; } #fsay:empty { display: none; }
+.f-check { min-height: 52px; display: inline-flex !important; align-items: center; gap: 10px; margin: 0 !important; } .f-check input { width: 24px; height: 24px; min-width: 24px; padding: 0; accent-color: var(--forest); }
+.fast40 h1, .fast40 h2 { text-wrap: balance; } .fast40 .lede { text-wrap: pretty; } @media (min-width: 801px) { .fast40 .f-week ol { grid-template-columns: repeat(3, 1fr); } .fast40 .f-week:has(li:nth-child(4):last-child) ol { grid-template-columns: repeat(4, 1fr); } }
+.f-say { margin-top: 14px; font-weight: 700; color: var(--forest); font-size: 1.1rem; }
+.f-week .f-easter { margin-top: 16px; max-width: 540px; border: 3px solid var(--gold); } .f-week[hidden] { display: none; }
 .f-week { margin-top: 36px; } .f-week h3 { font-size: 1.7rem; }
 .f-week ol { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 255px), 1fr)); gap: 14px; }
 .f-day { background: #fff; border: 1px solid #c8d4c8; border-radius: 18px; padding: 20px; }
@@ -398,9 +402,10 @@ section.block { padding: 72px 0; }
 @media (max-width: 800px) { .f-two, .f-share, .f-app { grid-template-columns: 1fr; gap: 28px; } .f-hero { padding: 48px 0; } .f-block { padding: 44px 0; } .f-app { gap: 14px; } }
 @media (max-width: 400px) { .f-food { grid-template-columns: 1fr; } }
 @media print {
+  .f-block:last-of-type { padding: 0; } html, body { min-height: 0 !important; } .f-plan { padding-bottom: 0 !important; }
   .fast21 ~ *, .nav, .f-cta, .f-start, #fhelp, #churches, .f-app, .skip { display: none !important; }
   footer { display: none; } body, .f-plan, .f-hero { background: #fff !important; } .f-hero h1, .f-hero .lede, .f-free { color: #000; }
   .f-hero, .f-block { padding: 10px 0; } .f-hero h1 { font-size: 26pt; } body { font-size: 10.5pt; } .f-hero .lede { font-size: 12pt; }
-  .f-week ol { grid-template-columns: 1fr 1fr; gap: 8px; } .f-day { padding: 10px; break-inside: avoid; } .f-week h3 { break-after: avoid; }
+  .f-week ol, .fast40 .f-week ol, .fast40 .f-week:has(li:nth-child(4):last-child) ol { grid-template-columns: 1fr 1fr; gap: 8px; } .f-day { padding: 10px; break-inside: avoid; } .f-week h3 { break-after: avoid; }
   .f-note { break-inside: avoid; margin-top: 14px; }
 }
