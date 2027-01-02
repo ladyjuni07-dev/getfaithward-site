@@ -63,6 +63,11 @@ img { display: block; max-width: 100%; height: auto; }
 .gift-btn { width: 100%; border: 2px solid var(--forest); border-radius: 12px; background: transparent; color: var(--forest); font: 600 16px Inter, sans-serif; padding: 11px; cursor: pointer; }
 .reader-close { display: block; margin: 12px auto 0; border: 0; background: none; color: #2C4A3E; font: 600 14px Inter, sans-serif; text-decoration: underline; cursor: pointer; padding: 6px; }
 .keep-btn { width: 100%; border: 2px solid rgba(255,255,255,.7); background: transparent; color: #fff; border-radius: 12px; font: 600 16px Inter, sans-serif; padding: 12px; margin: 0 0 14px; }
+.after a.send-btn { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 12px; background: var(--gold); color: #1d1503; font: 700 18px Inter, sans-serif; text-decoration: none; }
+.after a.send-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.send-own { margin: 0 0 18px; }
+.send-own p { margin: 8px 0 0; font-size: 15px; color: #fff; }
+.send-own[hidden] { display: none; }
 .stage:not(.opened) .card { visibility: hidden; }
 .opened .from-line { opacity: 0; transition: opacity .3s ease; }
 .revealed .open-btn { display: none; }

@@ -355,3 +355,52 @@ section.block { padding: 72px 0; }
 .plan.plus h3 { padding-right: 0; }
 
 [data-founding][hidden], [data-regular][hidden] { display: none !important; }
+
+/* 21 Days of Prayer and Fasting */
+.f-hero { background: linear-gradient(100deg, rgba(10,42,33,.94), rgba(10,42,33,.66)), url(assets/hero-valley.jpg) center 40%/cover; padding: 72px 0; }
+.f-hero h1 { color: #fff; font-size: clamp(2.5rem, 6vw, 4.6rem); max-width: 14em; }
+.f-hero .lede { margin-top: 18px; color: #fff; font-size: 1.2rem; }
+.f-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.f-free { margin-top: 18px; color: var(--gold); font-weight: 700; }
+.f-block { padding: 60px 0; }
+.f-block .lede { margin-top: 12px; }
+.f-two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; }
+.f-two h2 { font-size: clamp(1.8rem, 3.4vw, 2.5rem); }
+.f-food { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.f-food > div { background: var(--paper); border: 2px solid var(--forest); border-radius: 18px; padding: 20px; }
+.f-food > div + div { border-color: var(--gold); }
+.f-food ul { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.f-meals { margin: 20px 0 0; }
+.f-meals div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.f-meals dt { font-weight: 800; color: var(--forest); } .f-meals dd { margin: 2px 0 0; }
+.f-small { margin-top: 12px; font-size: 15px; color: var(--muted); }
+.f-note { margin-top: 36px; background: #fff; border: 2px solid var(--gold); border-radius: 18px; padding: 22px 24px; }
+.f-note p { margin-top: 8px; }
+.f-plan { background: var(--sage-soft); scroll-margin-top: 60px; }
+#churches { scroll-margin-top: 60px; }
+.f-start { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; margin-top: 20px; }
+.f-start label { display: block; font-weight: 700; margin-bottom: 6px; }
+.f-start input { height: 52px; min-width: 210px; padding: 0 14px; border: 2px solid var(--forest); border-radius: 14px; background: #fff; color: var(--ink); font: 600 16px var(--sans); }
+#fsay { font-weight: 700; color: var(--forest); font-size: 17px; } #fsay:empty { display: none; }
+.f-week { margin-top: 36px; } .f-week h3 { font-size: 1.7rem; }
+.f-week ol { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 255px), 1fr)); gap: 14px; }
+.f-day { background: #fff; border: 1px solid #c8d4c8; border-radius: 18px; padding: 20px; }
+.f-day.today { border: 3px solid var(--gold); padding: 18px; }
+.f-num { font-weight: 800; color: var(--gold-ink); font-size: 15px; } .f-date::before { content: " · "; } .f-date:empty::before { content: ""; }
+.f-day h4 { margin: 4px 0 0; font: 600 1.25rem/1.25 var(--serif); color: var(--forest); }
+.f-day blockquote { margin: 10px 0 0; font: 500 1.05rem/1.5 var(--serif); }
+.f-ref { margin-top: 8px; font-size: 15px; } .f-link { font-weight: 700; color: var(--forest); text-underline-offset: 3px; }
+.f-prompt { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 16px; }
+.f-share, .f-app { display: grid; gap: 40px; align-items: center; } .f-share { grid-template-columns: 1fr 1fr; } .f-app { grid-template-columns: 150px 1fr; }
+.f-copy { background: #fff; color: var(--ink); border-radius: 18px; padding: 24px; } .dark .f-copy h3 { color: var(--forest); }
+#fblurb { margin: 10px 0 18px; } #furl { font-weight: 700; overflow-wrap: anywhere; }
+#fcopied { margin-top: 10px; font-weight: 700; color: var(--forest); } #fcopied:empty { display: none; }
+@media (max-width: 800px) { .f-two, .f-share, .f-app { grid-template-columns: 1fr; gap: 28px; } .f-hero { padding: 48px 0; } .f-block { padding: 44px 0; } .f-app { gap: 14px; } }
+@media (max-width: 400px) { .f-food { grid-template-columns: 1fr; } }
+@media print {
+  .fast21 ~ *, .nav, .f-cta, .f-start, #fhelp, #churches, .f-app, .skip { display: none !important; }
+  footer { display: none; } body, .f-plan, .f-hero { background: #fff !important; } .f-hero h1, .f-hero .lede, .f-free { color: #000; }
+  .f-hero, .f-block { padding: 10px 0; } .f-hero h1 { font-size: 26pt; } body { font-size: 10.5pt; } .f-hero .lede { font-size: 12pt; }
+  .f-week ol { grid-template-columns: 1fr 1fr; gap: 8px; } .f-day { padding: 10px; break-inside: avoid; } .f-week h3 { break-after: avoid; }
+  .f-note { break-inside: avoid; margin-top: 14px; }
+}

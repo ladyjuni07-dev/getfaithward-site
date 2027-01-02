@@ -69,6 +69,10 @@
       </div>
     </section>
     <button type="button" class="keep-btn" id="keep">Save this card</button>
+    <div class="send-own" id="sendOwn">
+      <a class="send-btn" href="https://getevenhere.com/app/#/prayer/cards">Send your own card</a>
+      <p>5 free cards every month. No account needed.</p>
+    </div>
     <p>Sent with care using Even Here.</p>
     <a href="../">What is Even Here?</a>
     <p class="credit">Scripture quotations are from the World English Bible, which is in the public domain.</p>
@@ -78,6 +82,8 @@
 <script>
 // Short links (?c=CODE) keep texts tidy. The card is fetched with the public read-only key,
 // which can only open a card by its exact code. Older links with everything after "#" still work.
+// The sender's own preview inside the app doesn't need an invitation to send a card.
+if (new URLSearchParams(location.search).has("preview")) document.getElementById("sendOwn").hidden = true;
 window.FW_SB = { url: "https://pmjhctxeoudnytplumam.supabase.co", key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBtamhjdHhlb3Vkbnl0cGx1bWFtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM0NjA4NDcsImV4cCI6MjEwOTAzNjg0N30.4C0kBhcfG7Mq6h-3CwZCPQQlOwBxUENsENnAdKdUWBk" };
 (function () {
   var code = (new URLSearchParams(location.search).get("c") || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 10);
